@@ -1,0 +1,6982 @@
+{
+  "source": "Parametric Update week of 260522 (1).xlsx",
+  "partCount": 71,
+  "cellCount": 1324,
+  "parts": [
+    {
+      "part": "PIC32CM1216PL10064",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M0+",
+          "color": "red"
+        },
+        {
+          "column": "CPU Speed Max MHz (megahertz)",
+          "value": 24,
+          "color": "yellow"
+        },
+        {
+          "column": "Auxiliary Flash (KB)",
+          "value": 8,
+          "color": "yellow"
+        },
+        {
+          "column": "RAM KB (kilobyte)",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple Flash Panels",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "Packages",
+          "value": "SPDIP, SSOP, VQFN",
+          "color": "yellow"
+        },
+        {
+          "column": "LIN",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "CAN/CAN-FD",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "USB",
+          "value": "None",
+          "color": "yellow"
+        },
+        {
+          "column": "Number of USB Modules",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "I2S",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "IrDA",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Number of DACs",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "DAC Resolution (Bits)",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "DAC Outputs",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Comparator max speed (ns)",
+          "value": 120,
+          "color": "yellow"
+        },
+        {
+          "column": "Number of Op Amps",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "16-Bit Digital Timers",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "Quadrature Encoder Interface",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM outputs (including complementary)",
+          "value": 10,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM Resolution (Bits)",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": 42,
+          "color": "yellow"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": 15,
+          "color": "yellow"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": 10,
+          "color": "yellow"
+        },
+        {
+          "column": "Input Capture",
+          "value": 10,
+          "color": "yellow"
+        },
+        {
+          "column": "Single output CCP (SCCP)",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "Motor Control PWM Outputs",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "Configurable Logic Cell (CLC/CCL)",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "Hardware Touch Peripheral",
+          "value": "PTC",
+          "color": "yellow"
+        },
+        {
+          "column": "Peripheral Trigger Generator",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "Watch Dog Timer",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Windowed Watch Dog Timer (WWDT)",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Power On Reset",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Brown-Out Reset",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Vbat/Vddbu battery backup",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "TempRange Max",
+          "value": 125,
+          "color": "red"
+        },
+        {
+          "column": "TempRange Min",
+          "value": -40,
+          "color": "red"
+        },
+        {
+          "column": "Operation Voltage Max.(V)",
+          "value": 5.5,
+          "color": "red"
+        },
+        {
+          "column": "Operation Voltage Min.(V)",
+          "value": 1.8,
+          "color": "red"
+        },
+        {
+          "column": "Hardware RTCC/RTC",
+          "value": "Yes",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM1216PL10028",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M0+",
+          "color": "red"
+        },
+        {
+          "column": "CPU Speed Max MHz (megahertz)",
+          "value": 24,
+          "color": "yellow"
+        },
+        {
+          "column": "Auxiliary Flash (KB)",
+          "value": 8,
+          "color": "yellow"
+        },
+        {
+          "column": "RAM KB (kilobyte)",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple Flash Panels",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "I/O Pins Max",
+          "value": 22,
+          "color": "yellow"
+        },
+        {
+          "column": "Packages",
+          "value": "TQFP, VQFN",
+          "color": "yellow"
+        },
+        {
+          "column": "I2C",
+          "value": 1,
+          "color": "yellow"
+        },
+        {
+          "column": "SPI",
+          "value": 2,
+          "color": "yellow"
+        },
+        {
+          "column": "U(S)ART",
+          "value": 2,
+          "color": "yellow"
+        },
+        {
+          "column": "LIN",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "CAN/CAN-FD",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "USB",
+          "value": "None",
+          "color": "yellow"
+        },
+        {
+          "column": "Number of USB Modules",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "I2S",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "IrDA",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Number of DACs",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "DAC Resolution (Bits)",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "DAC Outputs",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Comparator max speed (ns)",
+          "value": 120,
+          "color": "yellow"
+        },
+        {
+          "column": "Number of Op Amps",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "16-Bit Digital Timers",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": 1,
+          "color": "yellow"
+        },
+        {
+          "column": "Quadrature Encoder Interface",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM outputs (including complementary)",
+          "value": 10,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM Resolution (Bits)",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": 42,
+          "color": "yellow"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": 15,
+          "color": "yellow"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": 10,
+          "color": "yellow"
+        },
+        {
+          "column": "Input Capture",
+          "value": 10,
+          "color": "yellow"
+        },
+        {
+          "column": "Single output CCP (SCCP)",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "Motor Control PWM Outputs",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "Direct Memory Access (DMA) Channels",
+          "value": 2,
+          "color": "yellow"
+        },
+        {
+          "column": "Configurable Logic Cell (CLC/CCL)",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "Hardware Touch Peripheral",
+          "value": "PTC",
+          "color": "yellow"
+        },
+        {
+          "column": "Peripheral Trigger Generator",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "Watch Dog Timer",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Windowed Watch Dog Timer (WWDT)",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Power On Reset",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Brown-Out Reset",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Vbat/Vddbu battery backup",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "TempRange Max",
+          "value": 125,
+          "color": "yellow"
+        },
+        {
+          "column": "TempRange Min",
+          "value": -40,
+          "color": "yellow"
+        },
+        {
+          "column": "Operation Voltage Max.(V)",
+          "value": 5.5,
+          "color": "yellow"
+        },
+        {
+          "column": "Operation Voltage Min.(V)",
+          "value": 1.8,
+          "color": "yellow"
+        },
+        {
+          "column": "Hardware RTCC/RTC",
+          "value": "Yes",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM1216PL10032",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M0+",
+          "color": "red"
+        },
+        {
+          "column": "CPU Speed Max MHz (megahertz)",
+          "value": 24,
+          "color": "yellow"
+        },
+        {
+          "column": "Auxiliary Flash (KB)",
+          "value": 8,
+          "color": "yellow"
+        },
+        {
+          "column": "RAM KB (kilobyte)",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple Flash Panels",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "I/O Pins Max",
+          "value": 26,
+          "color": "yellow"
+        },
+        {
+          "column": "Packages",
+          "value": "TQFP, VQFN",
+          "color": "yellow"
+        },
+        {
+          "column": "I2C",
+          "value": 1,
+          "color": "yellow"
+        },
+        {
+          "column": "SPI",
+          "value": 2,
+          "color": "yellow"
+        },
+        {
+          "column": "U(S)ART",
+          "value": 2,
+          "color": "yellow"
+        },
+        {
+          "column": "LIN",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "CAN/CAN-FD",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "USB",
+          "value": "None",
+          "color": "yellow"
+        },
+        {
+          "column": "Number of USB Modules",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "I2S",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "IrDA",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Number of DACs",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "DAC Resolution (Bits)",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "DAC Outputs",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Comparator max speed (ns)",
+          "value": 120,
+          "color": "yellow"
+        },
+        {
+          "column": "Number of Op Amps",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "16-Bit Digital Timers",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": 1,
+          "color": "yellow"
+        },
+        {
+          "column": "Quadrature Encoder Interface",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM outputs (including complementary)",
+          "value": 10,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM Resolution (Bits)",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": 42,
+          "color": "yellow"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": 15,
+          "color": "yellow"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": 10,
+          "color": "yellow"
+        },
+        {
+          "column": "Input Capture",
+          "value": 10,
+          "color": "yellow"
+        },
+        {
+          "column": "Single output CCP (SCCP)",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "Motor Control PWM Outputs",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "Direct Memory Access (DMA) Channels",
+          "value": 2,
+          "color": "yellow"
+        },
+        {
+          "column": "Configurable Logic Cell (CLC/CCL)",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "Hardware Touch Peripheral",
+          "value": "PTC",
+          "color": "yellow"
+        },
+        {
+          "column": "Peripheral Trigger Generator",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "Watch Dog Timer",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Windowed Watch Dog Timer (WWDT)",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Power On Reset",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Brown-Out Reset",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Vbat/Vddbu battery backup",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "TempRange Max",
+          "value": 125,
+          "color": "yellow"
+        },
+        {
+          "column": "TempRange Min",
+          "value": -40,
+          "color": "yellow"
+        },
+        {
+          "column": "Operation Voltage Max.(V)",
+          "value": 5.5,
+          "color": "yellow"
+        },
+        {
+          "column": "Operation Voltage Min.(V)",
+          "value": 1.8,
+          "color": "yellow"
+        },
+        {
+          "column": "Hardware RTCC/RTC",
+          "value": "Yes",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM1216PL10048",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M0+",
+          "color": "red"
+        },
+        {
+          "column": "CPU Speed Max MHz (megahertz)",
+          "value": 24,
+          "color": "yellow"
+        },
+        {
+          "column": "Auxiliary Flash (KB)",
+          "value": 8,
+          "color": "yellow"
+        },
+        {
+          "column": "RAM KB (kilobyte)",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple Flash Panels",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "I/O Pins Max",
+          "value": 41,
+          "color": "yellow"
+        },
+        {
+          "column": "Packages",
+          "value": "TQFP, VQFN",
+          "color": "yellow"
+        },
+        {
+          "column": "I2C",
+          "value": 1,
+          "color": "yellow"
+        },
+        {
+          "column": "SPI",
+          "value": 2,
+          "color": "yellow"
+        },
+        {
+          "column": "U(S)ART",
+          "value": 2,
+          "color": "yellow"
+        },
+        {
+          "column": "LIN",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "CAN/CAN-FD",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "USB",
+          "value": "None",
+          "color": "yellow"
+        },
+        {
+          "column": "Number of USB Modules",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "I2S",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "IrDA",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Number of DACs",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "DAC Resolution (Bits)",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "DAC Outputs",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Comparator max speed (ns)",
+          "value": 120,
+          "color": "yellow"
+        },
+        {
+          "column": "Number of Op Amps",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "16-Bit Digital Timers",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": 1,
+          "color": "yellow"
+        },
+        {
+          "column": "Quadrature Encoder Interface",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM outputs (including complementary)",
+          "value": 10,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM Resolution (Bits)",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": 42,
+          "color": "yellow"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": 15,
+          "color": "yellow"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": 10,
+          "color": "yellow"
+        },
+        {
+          "column": "Input Capture",
+          "value": 10,
+          "color": "yellow"
+        },
+        {
+          "column": "Single output CCP (SCCP)",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "Motor Control PWM Outputs",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "Direct Memory Access (DMA) Channels",
+          "value": 2,
+          "color": "yellow"
+        },
+        {
+          "column": "Configurable Logic Cell (CLC/CCL)",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "Hardware Touch Peripheral",
+          "value": "PTC",
+          "color": "yellow"
+        },
+        {
+          "column": "Peripheral Trigger Generator",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "Watch Dog Timer",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Windowed Watch Dog Timer (WWDT)",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Power On Reset",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Brown-Out Reset",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Vbat/Vddbu battery backup",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "TempRange Max",
+          "value": 125,
+          "color": "yellow"
+        },
+        {
+          "column": "TempRange Min",
+          "value": -40,
+          "color": "yellow"
+        },
+        {
+          "column": "Operation Voltage Max.(V)",
+          "value": 5.5,
+          "color": "yellow"
+        },
+        {
+          "column": "Operation Voltage Min.(V)",
+          "value": 1.8,
+          "color": "yellow"
+        },
+        {
+          "column": "Hardware RTCC/RTC",
+          "value": "Yes",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM6408PL10028",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M0+",
+          "color": "red"
+        },
+        {
+          "column": "Auxiliary Flash (KB)",
+          "value": 8,
+          "color": "yellow"
+        },
+        {
+          "column": "RAM KB (kilobyte)",
+          "value": 8,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple Flash Panels",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "I/O Pins Max",
+          "value": 22,
+          "color": "yellow"
+        },
+        {
+          "column": "Packages",
+          "value": "SPDIP, SSOP, VQFN",
+          "color": "red"
+        },
+        {
+          "column": "I2C",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "LIN",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "CAN/CAN-FD",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "USB",
+          "value": "None",
+          "color": "yellow"
+        },
+        {
+          "column": "Number of USB Modules",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "I2S",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "IrDA",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Number of DACs",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "DAC Resolution (Bits)",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "DAC Outputs",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Comparator max speed (ns)",
+          "value": 120,
+          "color": "yellow"
+        },
+        {
+          "column": "Number of Op Amps",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "16-Bit Digital Timers",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": 1,
+          "color": "yellow"
+        },
+        {
+          "column": "Quadrature Encoder Interface",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM outputs (including complementary)",
+          "value": 10,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM Resolution (Bits)",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": 42,
+          "color": "yellow"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": 15,
+          "color": "yellow"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": 10,
+          "color": "yellow"
+        },
+        {
+          "column": "Input Capture",
+          "value": 10,
+          "color": "yellow"
+        },
+        {
+          "column": "Single output CCP (SCCP)",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "Motor Control PWM Outputs",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "Direct Memory Access (DMA) Channels",
+          "value": 2,
+          "color": "yellow"
+        },
+        {
+          "column": "Configurable Logic Cell (CLC/CCL)",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "Peripheral Trigger Generator",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "Watch Dog Timer",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Windowed Watch Dog Timer (WWDT)",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Power On Reset",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Brown-Out Reset",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Vbat/Vddbu battery backup",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "TempRange Max",
+          "value": 125,
+          "color": "yellow"
+        },
+        {
+          "column": "TempRange Min",
+          "value": -40,
+          "color": "yellow"
+        },
+        {
+          "column": "Hardware RTCC/RTC",
+          "value": "Yes",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM6408PL10032",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M0+",
+          "color": "red"
+        },
+        {
+          "column": "Auxiliary Flash (KB)",
+          "value": 8,
+          "color": "yellow"
+        },
+        {
+          "column": "RAM KB (kilobyte)",
+          "value": 8,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple Flash Panels",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "I/O Pins Max",
+          "value": 26,
+          "color": "yellow"
+        },
+        {
+          "column": "Packages",
+          "value": "TQFP, VQFN",
+          "color": "red"
+        },
+        {
+          "column": "I2C",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "LIN",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "CAN/CAN-FD",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "USB",
+          "value": "None",
+          "color": "yellow"
+        },
+        {
+          "column": "Number of USB Modules",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "I2S",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "IrDA",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Number of DACs",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "DAC Resolution (Bits)",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "DAC Outputs",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Comparator max speed (ns)",
+          "value": 120,
+          "color": "yellow"
+        },
+        {
+          "column": "Number of Op Amps",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "16-Bit Digital Timers",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": 1,
+          "color": "yellow"
+        },
+        {
+          "column": "Quadrature Encoder Interface",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM outputs (including complementary)",
+          "value": 10,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM Resolution (Bits)",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": 42,
+          "color": "yellow"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": 15,
+          "color": "yellow"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": 10,
+          "color": "yellow"
+        },
+        {
+          "column": "Input Capture",
+          "value": 10,
+          "color": "yellow"
+        },
+        {
+          "column": "Single output CCP (SCCP)",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "Motor Control PWM Outputs",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "Direct Memory Access (DMA) Channels",
+          "value": 2,
+          "color": "yellow"
+        },
+        {
+          "column": "Configurable Logic Cell (CLC/CCL)",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "Peripheral Trigger Generator",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "Watch Dog Timer",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Windowed Watch Dog Timer (WWDT)",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Power On Reset",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Brown-Out Reset",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Vbat/Vddbu battery backup",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "TempRange Max",
+          "value": 125,
+          "color": "yellow"
+        },
+        {
+          "column": "TempRange Min",
+          "value": -40,
+          "color": "yellow"
+        },
+        {
+          "column": "Hardware RTCC/RTC",
+          "value": "Yes",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM6408PL10048",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M0+",
+          "color": "red"
+        },
+        {
+          "column": "Auxiliary Flash (KB)",
+          "value": 8,
+          "color": "yellow"
+        },
+        {
+          "column": "RAM KB (kilobyte)",
+          "value": 8,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple Flash Panels",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "I/O Pins Max",
+          "value": 41,
+          "color": "yellow"
+        },
+        {
+          "column": "Packages",
+          "value": "TQFP, VQFN",
+          "color": "red"
+        },
+        {
+          "column": "I2C",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "LIN",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "CAN/CAN-FD",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "USB",
+          "value": "None",
+          "color": "yellow"
+        },
+        {
+          "column": "Number of USB Modules",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "I2S",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "IrDA",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Number of DACs",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "DAC Resolution (Bits)",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "DAC Outputs",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Comparator max speed (ns)",
+          "value": 120,
+          "color": "yellow"
+        },
+        {
+          "column": "Number of Op Amps",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "16-Bit Digital Timers",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": 1,
+          "color": "yellow"
+        },
+        {
+          "column": "Quadrature Encoder Interface",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM outputs (including complementary)",
+          "value": 10,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM Resolution (Bits)",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": 42,
+          "color": "yellow"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": 15,
+          "color": "yellow"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": 10,
+          "color": "yellow"
+        },
+        {
+          "column": "Input Capture",
+          "value": 10,
+          "color": "yellow"
+        },
+        {
+          "column": "Single output CCP (SCCP)",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "Motor Control PWM Outputs",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "Direct Memory Access (DMA) Channels",
+          "value": 2,
+          "color": "yellow"
+        },
+        {
+          "column": "Configurable Logic Cell (CLC/CCL)",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "Peripheral Trigger Generator",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "Watch Dog Timer",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Windowed Watch Dog Timer (WWDT)",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Power On Reset",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Brown-Out Reset",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Vbat/Vddbu battery backup",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "TempRange Max",
+          "value": 125,
+          "color": "yellow"
+        },
+        {
+          "column": "TempRange Min",
+          "value": -40,
+          "color": "yellow"
+        },
+        {
+          "column": "Hardware RTCC/RTC",
+          "value": "Yes",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM6408PL10064",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M0+",
+          "color": "red"
+        },
+        {
+          "column": "Auxiliary Flash (KB)",
+          "value": 8,
+          "color": "yellow"
+        },
+        {
+          "column": "RAM KB (kilobyte)",
+          "value": 8,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple Flash Panels",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "I/O Pins Max",
+          "value": 55,
+          "color": "yellow"
+        },
+        {
+          "column": "Packages",
+          "value": "TQFP, VQFN",
+          "color": "red"
+        },
+        {
+          "column": "LIN",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "CAN/CAN-FD",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "USB",
+          "value": "None",
+          "color": "yellow"
+        },
+        {
+          "column": "Number of USB Modules",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "I2S",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "IrDA",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Number of DACs",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "DAC Resolution (Bits)",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "DAC Outputs",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Comparator max speed (ns)",
+          "value": 120,
+          "color": "yellow"
+        },
+        {
+          "column": "Number of Op Amps",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "16-Bit Digital Timers",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": 1,
+          "color": "yellow"
+        },
+        {
+          "column": "Quadrature Encoder Interface",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM outputs (including complementary)",
+          "value": 10,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM Resolution (Bits)",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": 42,
+          "color": "yellow"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": 15,
+          "color": "yellow"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": 10,
+          "color": "yellow"
+        },
+        {
+          "column": "Input Capture",
+          "value": 10,
+          "color": "yellow"
+        },
+        {
+          "column": "Single output CCP (SCCP)",
+          "value": 3,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "Motor Control PWM Outputs",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "Direct Memory Access (DMA) Channels",
+          "value": 2,
+          "color": "yellow"
+        },
+        {
+          "column": "Configurable Logic Cell (CLC/CCL)",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "Peripheral Trigger Generator",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "Watch Dog Timer",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Windowed Watch Dog Timer (WWDT)",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Power On Reset",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Brown-Out Reset",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Vbat/Vddbu battery backup",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "TempRange Max",
+          "value": 125,
+          "color": "yellow"
+        },
+        {
+          "column": "TempRange Min",
+          "value": -40,
+          "color": "yellow"
+        },
+        {
+          "column": "Hardware RTCC/RTC",
+          "value": "Yes",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM3204JH00048",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M0+",
+          "color": "red"
+        },
+        {
+          "column": "CPU Speed (MIPS/DMIPS)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Multiple Flash Panels",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "I/O Pins Max",
+          "value": 38,
+          "color": "yellow"
+        },
+        {
+          "column": "Packages",
+          "value": "TQFP, VQFN",
+          "color": "red"
+        },
+        {
+          "column": "U(S)ART",
+          "value": 4,
+          "color": "red"
+        },
+        {
+          "column": "LIN",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "IrDA",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Number of DACs",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "DAC Resolution (Bits)",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "DAC Outputs",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Comparator max speed (ns)",
+          "value": 68,
+          "color": "yellow"
+        },
+        {
+          "column": "16-Bit Digital Timers",
+          "value": 5,
+          "color": "yellow"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": 1,
+          "color": "yellow"
+        },
+        {
+          "column": "Quadrature Encoder Interface",
+          "value": 0,
+          "color": "red"
+        },
+        {
+          "column": "PWM outputs (including complementary)",
+          "value": 24,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM Resolution (Bits)",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": 21,
+          "color": "yellow"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": 8,
+          "color": "yellow"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": 10,
+          "color": "yellow"
+        },
+        {
+          "column": "Input Capture",
+          "value": 10,
+          "color": "yellow"
+        },
+        {
+          "column": "Single output CCP (SCCP)",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": 5,
+          "color": "yellow"
+        },
+        {
+          "column": "Motor Control PWM Outputs",
+          "value": 14,
+          "color": "red"
+        },
+        {
+          "column": "Configurable Logic Cell Modules (CLC /CCL) Type",
+          "value": "CCL",
+          "color": "yellow"
+        },
+        {
+          "column": "Configurable Logic Cell (CLC/CCL)",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "Peripheral Trigger Generator",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "Watch Dog Timer",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Windowed Watch Dog Timer (WWDT)",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Power On Reset",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Brown-Out Reset",
+          "value": "Programmable BOR",
+          "color": "yellow"
+        },
+        {
+          "column": "Hardware RTCC/RTC",
+          "value": "Yes",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM5112SG00048",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M23",
+          "color": "red"
+        },
+        {
+          "column": "Packages",
+          "value": "48\\TQFP48\\VQFN",
+          "color": "red"
+        },
+        {
+          "column": "U(S)ART",
+          "value": 6,
+          "color": "red"
+        },
+        {
+          "column": "Quadrature Encoder Interface",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Motor Control PWM Outputs",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Peripheral Trigger Generator",
+          "value": "No",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM5112SG00064",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M23",
+          "color": "red"
+        },
+        {
+          "column": "Peripheral Trigger Generator",
+          "value": "No",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM5112SG00100",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M23",
+          "color": "red"
+        },
+        {
+          "column": "Peripheral Trigger Generator",
+          "value": "No",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM5112GC00048",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M23",
+          "color": "red"
+        },
+        {
+          "column": "Peripheral Trigger Generator",
+          "value": "No",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM5112GC00064",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M23",
+          "color": "red"
+        },
+        {
+          "column": "Peripheral Trigger Generator",
+          "value": "No",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM5112GC00100",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M23",
+          "color": "red"
+        },
+        {
+          "column": "Peripheral Trigger Generator",
+          "value": "No",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CZ4010CA90208",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "Cortex-M7",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM1602GV00032",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M0+",
+          "color": "red"
+        },
+        {
+          "column": "Multiple Flash Panels",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "I/O Pins Max",
+          "value": 26,
+          "color": "yellow"
+        },
+        {
+          "column": "Packages",
+          "value": "TQFP, VQFN",
+          "color": "red"
+        },
+        {
+          "column": "LIN",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "IrDA",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "Number of DACs",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "DAC Outputs",
+          "value": 1,
+          "color": "yellow"
+        },
+        {
+          "column": "Comparator max speed (ns)",
+          "value": 83,
+          "color": "yellow"
+        },
+        {
+          "column": "16-Bit Digital Timers",
+          "value": 6,
+          "color": "yellow"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": 1,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM outputs (including complementary)",
+          "value": 12,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM Resolution (Bits)",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": 21,
+          "color": "yellow"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": 8,
+          "color": "yellow"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": 12,
+          "color": "yellow"
+        },
+        {
+          "column": "Input Capture",
+          "value": 12,
+          "color": "yellow"
+        },
+        {
+          "column": "Single output CCP (SCCP)",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": 6,
+          "color": "yellow"
+        },
+        {
+          "column": "Peripheral Trigger Generator",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "Watch Dog Timer",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Windowed Watch Dog Timer (WWDT)",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Power On Reset",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Brown-Out Reset",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Hardware RTCC/RTC",
+          "value": "Yes",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM3204GV00032",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M0+",
+          "color": "red"
+        },
+        {
+          "column": "Multiple Flash Panels",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "I/O Pins Max",
+          "value": 26,
+          "color": "yellow"
+        },
+        {
+          "column": "Packages",
+          "value": "TQFP, VQFN",
+          "color": "red"
+        },
+        {
+          "column": "LIN",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "IrDA",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "Number of DACs",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "DAC Outputs",
+          "value": 1,
+          "color": "yellow"
+        },
+        {
+          "column": "Comparator max speed (ns)",
+          "value": 83,
+          "color": "yellow"
+        },
+        {
+          "column": "16-Bit Digital Timers",
+          "value": 6,
+          "color": "yellow"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": 1,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM outputs (including complementary)",
+          "value": 12,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM Resolution (Bits)",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": 21,
+          "color": "yellow"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": 8,
+          "color": "yellow"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": 12,
+          "color": "yellow"
+        },
+        {
+          "column": "Input Capture",
+          "value": 12,
+          "color": "yellow"
+        },
+        {
+          "column": "Single output CCP (SCCP)",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": 6,
+          "color": "yellow"
+        },
+        {
+          "column": "Peripheral Trigger Generator",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "Watch Dog Timer",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Windowed Watch Dog Timer (WWDT)",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Power On Reset",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Brown-Out Reset",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Part Family",
+          "value": "PIC32CM GV",
+          "color": "yellow"
+        },
+        {
+          "column": "Hardware RTCC/RTC",
+          "value": "Yes",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM1602GV00048",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M0+",
+          "color": "red"
+        },
+        {
+          "column": "Multiple Flash Panels",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "I/O Pins Max",
+          "value": 38,
+          "color": "yellow"
+        },
+        {
+          "column": "Packages",
+          "value": "TQFP, VQFN",
+          "color": "red"
+        },
+        {
+          "column": "U(S)ART",
+          "value": 6,
+          "color": "red"
+        },
+        {
+          "column": "LIN",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "IrDA",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "Number of DACs",
+          "value": 1,
+          "color": "yellow"
+        },
+        {
+          "column": "DAC Outputs",
+          "value": 1,
+          "color": "yellow"
+        },
+        {
+          "column": "Number of Comparators",
+          "value": 2,
+          "color": "yellow"
+        },
+        {
+          "column": "Comparator max speed (ns)",
+          "value": 83,
+          "color": "yellow"
+        },
+        {
+          "column": "16-Bit Digital Timers",
+          "value": 6,
+          "color": "yellow"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": 1,
+          "color": "yellow"
+        },
+        {
+          "column": "Quadrature Encoder Interface",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM outputs (including complementary)",
+          "value": 12,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM Resolution (Bits)",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": 21,
+          "color": "yellow"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": 8,
+          "color": "yellow"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": 12,
+          "color": "yellow"
+        },
+        {
+          "column": "Input Capture",
+          "value": 12,
+          "color": "yellow"
+        },
+        {
+          "column": "Single output CCP (SCCP)",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": 6,
+          "color": "yellow"
+        },
+        {
+          "column": "Motor Control PWM Outputs",
+          "value": 9,
+          "color": "yellow"
+        },
+        {
+          "column": "Peripheral Trigger Generator",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "Watch Dog Timer",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Windowed Watch Dog Timer (WWDT)",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Power On Reset",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Brown-Out Reset",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Part Family",
+          "value": "PIC32CM GV",
+          "color": "yellow"
+        },
+        {
+          "column": "Hardware RTCC/RTC",
+          "value": "Yes",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM3204GV00048",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M0+",
+          "color": "red"
+        },
+        {
+          "column": "CPU Speed (MIPS/DMIPS)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Multiple Flash Panels",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "I/O Pins Max",
+          "value": 38,
+          "color": "yellow"
+        },
+        {
+          "column": "Packages",
+          "value": "TQFP, VQFN",
+          "color": "red"
+        },
+        {
+          "column": "U(S)ART",
+          "value": 6,
+          "color": "red"
+        },
+        {
+          "column": "LIN",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "IrDA",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "Number of DACs",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "DAC Resolution (Bits)",
+          "value": 10,
+          "color": "red"
+        },
+        {
+          "column": "DAC Outputs",
+          "value": 1,
+          "color": "yellow"
+        },
+        {
+          "column": "Comparator max speed (ns)",
+          "value": 83,
+          "color": "yellow"
+        },
+        {
+          "column": "16-Bit Digital Timers",
+          "value": 6,
+          "color": "yellow"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": 1,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM outputs (including complementary)",
+          "value": 12,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM Resolution (Bits)",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": 21,
+          "color": "yellow"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": 8,
+          "color": "yellow"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": 12,
+          "color": "yellow"
+        },
+        {
+          "column": "Input Capture",
+          "value": 12,
+          "color": "yellow"
+        },
+        {
+          "column": "Single output CCP (SCCP)",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": 6,
+          "color": "yellow"
+        },
+        {
+          "column": "Peripheral Trigger Generator",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "Watch Dog Timer",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Windowed Watch Dog Timer (WWDT)",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Power On Reset",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Brown-Out Reset",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Hardware RTCC/RTC",
+          "value": "Yes",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM1602GV00064",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M0+",
+          "color": "red"
+        },
+        {
+          "column": "Multiple Flash Panels",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "I/O Pins Max",
+          "value": 52,
+          "color": "yellow"
+        },
+        {
+          "column": "Packages",
+          "value": "TQFP, VQFN",
+          "color": "red"
+        },
+        {
+          "column": "U(S)ART",
+          "value": 6,
+          "color": "red"
+        },
+        {
+          "column": "LIN",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "IrDA",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "DAC Outputs",
+          "value": 1,
+          "color": "yellow"
+        },
+        {
+          "column": "Comparator max speed (ns)",
+          "value": 83,
+          "color": "yellow"
+        },
+        {
+          "column": "16-Bit Digital Timers",
+          "value": 8,
+          "color": "yellow"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": 1,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM outputs (including complementary)",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM Resolution (Bits)",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": 21,
+          "color": "yellow"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": 8,
+          "color": "yellow"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "Input Capture",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "Single output CCP (SCCP)",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": 8,
+          "color": "yellow"
+        },
+        {
+          "column": "Peripheral Trigger Generator",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "Watch Dog Timer",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Windowed Watch Dog Timer (WWDT)",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Power On Reset",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Brown-Out Reset",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Vbat/Vddbu battery backup",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "Part Family",
+          "value": "PIC32CM GV",
+          "color": "yellow"
+        },
+        {
+          "column": "Hardware RTCC/RTC",
+          "value": "Yes",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM3204GV00064",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M0+",
+          "color": "red"
+        },
+        {
+          "column": "CPU Speed (MIPS/DMIPS)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Multiple Flash Panels",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "I/O Pins Max",
+          "value": 52,
+          "color": "yellow"
+        },
+        {
+          "column": "Packages",
+          "value": "TQFP, VQFN",
+          "color": "red"
+        },
+        {
+          "column": "SPI",
+          "value": 6,
+          "color": "yellow"
+        },
+        {
+          "column": "U(S)ART",
+          "value": 6,
+          "color": "red"
+        },
+        {
+          "column": "LIN",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "USB",
+          "value": "None",
+          "color": "yellow"
+        },
+        {
+          "column": "Number of USB Modules",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "IrDA",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "Number of DACs",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "DAC Resolution (Bits)",
+          "value": 10,
+          "color": "yellow"
+        },
+        {
+          "column": "DAC Outputs",
+          "value": 1,
+          "color": "yellow"
+        },
+        {
+          "column": "Comparator max speed (ns)",
+          "value": 83,
+          "color": "yellow"
+        },
+        {
+          "column": "16-Bit Digital Timers",
+          "value": 8,
+          "color": "yellow"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": 1,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM outputs (including complementary)",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM Resolution (Bits)",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": 21,
+          "color": "yellow"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": 8,
+          "color": "yellow"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "Input Capture",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "Single output CCP (SCCP)",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": 8,
+          "color": "yellow"
+        },
+        {
+          "column": "Motor Control PWM Outputs",
+          "value": 9,
+          "color": "yellow"
+        },
+        {
+          "column": "Peripheral Trigger Generator",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "Watch Dog Timer",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Windowed Watch Dog Timer (WWDT)",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Power On Reset",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Brown-Out Reset",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Hardware RTCC/RTC",
+          "value": "Yes",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM3204JH00032",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M0+",
+          "color": "red"
+        },
+        {
+          "column": "CPU Speed (MIPS/DMIPS)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Multiple Flash Panels",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "I/O Pins Max",
+          "value": 26,
+          "color": "yellow"
+        },
+        {
+          "column": "Packages",
+          "value": "TQFP, VQFN",
+          "color": "red"
+        },
+        {
+          "column": "U(S)ART",
+          "value": 4,
+          "color": "red"
+        },
+        {
+          "column": "LIN",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "I2S",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "IrDA",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "ADC Channels",
+          "value": 10,
+          "color": "red"
+        },
+        {
+          "column": "DAC Outputs",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Comparator max speed (ns)",
+          "value": 68,
+          "color": "yellow"
+        },
+        {
+          "column": "16-Bit Digital Timers",
+          "value": 8,
+          "color": "yellow"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": 1,
+          "color": "yellow"
+        },
+        {
+          "column": "Quadrature Encoder Interface",
+          "value": 0,
+          "color": "red"
+        },
+        {
+          "column": "PWM outputs (including complementary)",
+          "value": 24,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM Resolution (Bits)",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": 21,
+          "color": "yellow"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": 8,
+          "color": "yellow"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": 10,
+          "color": "yellow"
+        },
+        {
+          "column": "Input Capture",
+          "value": 10,
+          "color": "yellow"
+        },
+        {
+          "column": "Single output CCP (SCCP)",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": 5,
+          "color": "yellow"
+        },
+        {
+          "column": "Motor Control PWM Outputs",
+          "value": 14,
+          "color": "yellow"
+        },
+        {
+          "column": "Configurable Logic Cell Modules (CLC /CCL) Type",
+          "value": "CCL",
+          "color": "yellow"
+        },
+        {
+          "column": "Configurable Logic Cell (CLC/CCL)",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "Peripheral Trigger Generator",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "Watch Dog Timer",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Windowed Watch Dog Timer (WWDT)",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Power On Reset",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Brown-Out Reset",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Vbat/Vddbu battery backup",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "Hardware RTCC/RTC",
+          "value": "Yes",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM1216JH01032",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M0+",
+          "color": "red"
+        },
+        {
+          "column": "RAM KB (kilobyte)",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple Flash Panels",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "I/O Pins Max",
+          "value": 26,
+          "color": "yellow"
+        },
+        {
+          "column": "Packages",
+          "value": "TQFP, VQFN",
+          "color": "red"
+        },
+        {
+          "column": "I2C",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "SPI",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "U(S)ART",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "LIN",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "USB",
+          "value": "None",
+          "color": "yellow"
+        },
+        {
+          "column": "Number of USB Modules",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "I2S",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "IrDA",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "ADC Resolution (bits)",
+          "value": 12,
+          "color": "yellow"
+        },
+        {
+          "column": "ADC Channels",
+          "value": 10,
+          "color": "yellow"
+        },
+        {
+          "column": "Number of DACs",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "DAC Resolution (Bits)",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "DAC Outputs",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Number of Comparators",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "Comparator max speed (ns)",
+          "value": 65,
+          "color": "yellow"
+        },
+        {
+          "column": "Number of Op Amps",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "16-Bit Digital Timers",
+          "value": 5,
+          "color": "yellow"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": 1,
+          "color": "yellow"
+        },
+        {
+          "column": "Quadrature Encoder Interface",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM outputs (including complementary)",
+          "value": 10,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM Resolution (Bits)",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": 21,
+          "color": "yellow"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": 9,
+          "color": "yellow"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": 10,
+          "color": "yellow"
+        },
+        {
+          "column": "Input Capture",
+          "value": 10,
+          "color": "yellow"
+        },
+        {
+          "column": "Single output CCP (SCCP)",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": 5,
+          "color": "yellow"
+        },
+        {
+          "column": "Motor Control PWM Outputs",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Direct Memory Access (DMA) Channels",
+          "value": 12,
+          "color": "yellow"
+        },
+        {
+          "column": "Configurable Logic Cell (CLC/CCL)",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Hardware Touch Peripheral",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Peripheral Trigger Generator",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "Watch Dog Timer",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Windowed Watch Dog Timer (WWDT)",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Power On Reset",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Brown-Out Reset",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Vbat/Vddbu battery backup",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "Hardware RTCC/RTC",
+          "value": "Yes",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM6408JH00032",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M0+",
+          "color": "red"
+        },
+        {
+          "column": "Auxiliary Flash (KB)",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple Flash Panels",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "I/O Pins Max",
+          "value": 26,
+          "color": "yellow"
+        },
+        {
+          "column": "Packages",
+          "value": "TQFP, VQFN",
+          "color": "red"
+        },
+        {
+          "column": "LIN",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "CAN/CAN-FD",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "USB",
+          "value": "None",
+          "color": "yellow"
+        },
+        {
+          "column": "Number of USB Modules",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "I2S",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "IrDA",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "ADC Resolution (bits)",
+          "value": 12,
+          "color": "yellow"
+        },
+        {
+          "column": "ADC Channels",
+          "value": 10,
+          "color": "yellow"
+        },
+        {
+          "column": "Number of DACs",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "DAC Resolution (Bits)",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "DAC Outputs",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Number of Comparators",
+          "value": 2,
+          "color": "yellow"
+        },
+        {
+          "column": "Comparator max speed (ns)",
+          "value": 68,
+          "color": "yellow"
+        },
+        {
+          "column": "Number of Op Amps",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "16-Bit Digital Timers",
+          "value": 8,
+          "color": "yellow"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": 1,
+          "color": "yellow"
+        },
+        {
+          "column": "Quadrature Encoder Interface",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM outputs (including complementary)",
+          "value": 24,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM Resolution (Bits)",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": 21,
+          "color": "yellow"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": 8,
+          "color": "yellow"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": 10,
+          "color": "yellow"
+        },
+        {
+          "column": "Input Capture",
+          "value": 10,
+          "color": "yellow"
+        },
+        {
+          "column": "Single output CCP (SCCP)",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": 5,
+          "color": "yellow"
+        },
+        {
+          "column": "Motor Control PWM Outputs",
+          "value": 14,
+          "color": "yellow"
+        },
+        {
+          "column": "Configurable Logic Cell Modules (CLC /CCL) Type",
+          "value": "CCL",
+          "color": "yellow"
+        },
+        {
+          "column": "Configurable Logic Cell (CLC/CCL)",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "Peripheral Trigger Generator",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "Watch Dog Timer",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Windowed Watch Dog Timer (WWDT)",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Power On Reset",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Brown-Out Reset",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Vbat/Vddbu battery backup",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "Hardware RTCC/RTC",
+          "value": "Yes",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM3204JH00064",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M0+",
+          "color": "red"
+        },
+        {
+          "column": "CPU Speed (MIPS/DMIPS)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Multiple Flash Panels",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "I/O Pins Max",
+          "value": 52,
+          "color": "yellow"
+        },
+        {
+          "column": "Packages",
+          "value": "TQFP, VQFN",
+          "color": "red"
+        },
+        {
+          "column": "U(S)ART",
+          "value": 4,
+          "color": "red"
+        },
+        {
+          "column": "LIN",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "I2S",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "IrDA",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "DAC Outputs",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Comparator max speed (ns)",
+          "value": 68,
+          "color": "yellow"
+        },
+        {
+          "column": "16-Bit Digital Timers",
+          "value": 8,
+          "color": "yellow"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": 1,
+          "color": "yellow"
+        },
+        {
+          "column": "Quadrature Encoder Interface",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM outputs (including complementary)",
+          "value": 24,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM Resolution (Bits)",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": 21,
+          "color": "yellow"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": 8,
+          "color": "yellow"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": 10,
+          "color": "yellow"
+        },
+        {
+          "column": "Input Capture",
+          "value": 10,
+          "color": "yellow"
+        },
+        {
+          "column": "Single output CCP (SCCP)",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": 5,
+          "color": "yellow"
+        },
+        {
+          "column": "Motor Control PWM Outputs",
+          "value": 14,
+          "color": "red"
+        },
+        {
+          "column": "Configurable Logic Cell Modules (CLC /CCL) Type",
+          "value": "CCL",
+          "color": "yellow"
+        },
+        {
+          "column": "Configurable Logic Cell (CLC/CCL)",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "Peripheral Trigger Generator",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "Watch Dog Timer",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Windowed Watch Dog Timer (WWDT)",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Power On Reset",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Brown-Out Reset",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Vbat/Vddbu battery backup",
+          "value": "No",
+          "color": "red"
+        },
+        {
+          "column": "Hardware RTCC/RTC",
+          "value": "Yes",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM6408JH00048",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M0+",
+          "color": "red"
+        },
+        {
+          "column": "CPU Speed (MIPS/DMIPS)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Multiple Flash Panels",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "I/O Pins Max",
+          "value": 38,
+          "color": "yellow"
+        },
+        {
+          "column": "Packages",
+          "value": "TQFP, VQFN",
+          "color": "red"
+        },
+        {
+          "column": "U(S)ART",
+          "value": 4,
+          "color": "red"
+        },
+        {
+          "column": "LIN",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "IrDA",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Comparator max speed (ns)",
+          "value": 68,
+          "color": "yellow"
+        },
+        {
+          "column": "16-Bit Digital Timers",
+          "value": 8,
+          "color": "yellow"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": 1,
+          "color": "yellow"
+        },
+        {
+          "column": "Quadrature Encoder Interface",
+          "value": 0,
+          "color": "red"
+        },
+        {
+          "column": "PWM outputs (including complementary)",
+          "value": 24,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM Resolution (Bits)",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": 21,
+          "color": "yellow"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": 8,
+          "color": "yellow"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": 10,
+          "color": "yellow"
+        },
+        {
+          "column": "Input Capture",
+          "value": 10,
+          "color": "yellow"
+        },
+        {
+          "column": "Single output CCP (SCCP)",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": 5,
+          "color": "yellow"
+        },
+        {
+          "column": "Motor Control PWM Outputs",
+          "value": 14,
+          "color": "red"
+        },
+        {
+          "column": "Configurable Logic Cell Modules (CLC /CCL) Type",
+          "value": "CCL",
+          "color": "yellow"
+        },
+        {
+          "column": "Configurable Logic Cell (CLC/CCL)",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "Peripheral Trigger Generator",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "Watch Dog Timer",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Windowed Watch Dog Timer (WWDT)",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Power On Reset",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Brown-Out Reset",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Hardware RTCC/RTC",
+          "value": "Yes",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM6408JH00064",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M0+",
+          "color": "red"
+        },
+        {
+          "column": "CPU Speed (MIPS/DMIPS)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Multiple Flash Panels",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "I/O Pins Max",
+          "value": 52,
+          "color": "yellow"
+        },
+        {
+          "column": "Packages",
+          "value": "TQFP, VQFN",
+          "color": "red"
+        },
+        {
+          "column": "U(S)ART",
+          "value": 4,
+          "color": "red"
+        },
+        {
+          "column": "LIN",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "IrDA",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "DAC Outputs",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Comparator max speed (ns)",
+          "value": 68,
+          "color": "yellow"
+        },
+        {
+          "column": "16-Bit Digital Timers",
+          "value": 8,
+          "color": "yellow"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": 1,
+          "color": "yellow"
+        },
+        {
+          "column": "Quadrature Encoder Interface",
+          "value": 0,
+          "color": "red"
+        },
+        {
+          "column": "PWM outputs (including complementary)",
+          "value": 24,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM Resolution (Bits)",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": 21,
+          "color": "yellow"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": 8,
+          "color": "yellow"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": 10,
+          "color": "yellow"
+        },
+        {
+          "column": "Input Capture",
+          "value": 10,
+          "color": "yellow"
+        },
+        {
+          "column": "Single output CCP (SCCP)",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": 5,
+          "color": "yellow"
+        },
+        {
+          "column": "Motor Control PWM Outputs",
+          "value": 14,
+          "color": "red"
+        },
+        {
+          "column": "Configurable Logic Cell Modules (CLC /CCL) Type",
+          "value": "CCL",
+          "color": "yellow"
+        },
+        {
+          "column": "Configurable Logic Cell (CLC/CCL)",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "Peripheral Trigger Generator",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "Watch Dog Timer",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Windowed Watch Dog Timer (WWDT)",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Power On Reset",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Brown-Out Reset",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Hardware RTCC/RTC",
+          "value": "Yes",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM1216JH01048",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M0+",
+          "color": "red"
+        },
+        {
+          "column": "CPU Speed (MIPS/DMIPS)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Auxiliary Flash (KB)",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple Flash Panels",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "I/O Pins Max",
+          "value": 38,
+          "color": "red"
+        },
+        {
+          "column": "Packages",
+          "value": "TQFP, VQFN",
+          "color": "red"
+        },
+        {
+          "column": "I2C",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "SPI",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "U(S)ART",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "CAN/CAN-FD",
+          "value": 1,
+          "color": "yellow"
+        },
+        {
+          "column": "USB",
+          "value": "None",
+          "color": "yellow"
+        },
+        {
+          "column": "Number of USB Modules",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "I2S",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "IrDA",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "ADC Resolution (bits)",
+          "value": 12,
+          "color": "yellow"
+        },
+        {
+          "column": "ADC Channels",
+          "value": 12,
+          "color": "yellow"
+        },
+        {
+          "column": "Number of DACs",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "DAC Resolution (Bits)",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "DAC Outputs",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Number of Comparators",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "Comparator max speed (ns)",
+          "value": 65,
+          "color": "yellow"
+        },
+        {
+          "column": "Number of Op Amps",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "16-Bit Digital Timers",
+          "value": 5,
+          "color": "yellow"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": 1,
+          "color": "yellow"
+        },
+        {
+          "column": "Quadrature Encoder Interface",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM outputs (including complementary)",
+          "value": 10,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM Resolution (Bits)",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": 21,
+          "color": "yellow"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": 9,
+          "color": "yellow"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": 10,
+          "color": "yellow"
+        },
+        {
+          "column": "Input Capture",
+          "value": 10,
+          "color": "yellow"
+        },
+        {
+          "column": "Single output CCP (SCCP)",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": 5,
+          "color": "yellow"
+        },
+        {
+          "column": "Motor Control PWM Outputs",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Hardware Touch Peripheral",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Peripheral Trigger Generator",
+          "value": "No",
+          "color": "yellow"
+        },
+        {
+          "column": "Watch Dog Timer",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Windowed Watch Dog Timer (WWDT)",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Power On Reset",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Brown-Out Reset",
+          "value": "Yes",
+          "color": "red"
+        },
+        {
+          "column": "Vbat/Vddbu battery backup",
+          "value": "No",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM2532JH00048",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M0+",
+          "color": "red"
+        },
+        {
+          "column": "CPU Speed (MIPS/DMIPS)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Packages",
+          "value": "TQFP, VQFN",
+          "color": "red"
+        },
+        {
+          "column": "I2C",
+          "value": 6,
+          "color": "yellow"
+        },
+        {
+          "column": "SPI",
+          "value": 6,
+          "color": "yellow"
+        },
+        {
+          "column": "U(S)ART",
+          "value": 6,
+          "color": "yellow"
+        },
+        {
+          "column": "I2S",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "IrDA",
+          "value": "Yes",
+          "color": "red"
+        },
+        {
+          "column": "Comparator max speed (ns)",
+          "value": 65,
+          "color": "red"
+        },
+        {
+          "column": "16-Bit Digital Timers",
+          "value": 11,
+          "color": "yellow"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (Bits)",
+          "value": 24,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": 21,
+          "color": "red"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": 9,
+          "color": "red"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": 16,
+          "color": "red"
+        },
+        {
+          "column": "Input Capture",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": 8,
+          "color": "red"
+        },
+        {
+          "column": "Motor Control PWM Outputs",
+          "value": 14,
+          "color": "red"
+        },
+        {
+          "column": "Configurable Logic Cell (CLC/CCL)",
+          "value": 4,
+          "color": "red"
+        },
+        {
+          "column": "Windowed Watch Dog Timer (WWDT)",
+          "value": "Yes",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM2532JH00032",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M0+",
+          "color": "red"
+        },
+        {
+          "column": "CPU Speed (MIPS/DMIPS)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Packages",
+          "value": "TQFP",
+          "color": "red"
+        },
+        {
+          "column": "I2C",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "SPI",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "U(S)ART",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "I2S",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "IrDA",
+          "value": "Yes",
+          "color": "red"
+        },
+        {
+          "column": "Comparator max speed (ns)",
+          "value": 65,
+          "color": "red"
+        },
+        {
+          "column": "16-Bit Digital Timers",
+          "value": 11,
+          "color": "yellow"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (Bits)",
+          "value": 24,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": 21,
+          "color": "red"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": 9,
+          "color": "red"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": 16,
+          "color": "red"
+        },
+        {
+          "column": "Input Capture",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": 8,
+          "color": "red"
+        },
+        {
+          "column": "Motor Control PWM Outputs",
+          "value": 14,
+          "color": "red"
+        },
+        {
+          "column": "Configurable Logic Cell (CLC/CCL)",
+          "value": 4,
+          "color": "red"
+        },
+        {
+          "column": "Windowed Watch Dog Timer (WWDT)",
+          "value": "Yes",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM2532JH01048",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M0+",
+          "color": "red"
+        },
+        {
+          "column": "CPU Speed (MIPS/DMIPS)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Packages",
+          "value": "TQFP, VQFN",
+          "color": "red"
+        },
+        {
+          "column": "I2C",
+          "value": 6,
+          "color": "yellow"
+        },
+        {
+          "column": "SPI",
+          "value": 6,
+          "color": "yellow"
+        },
+        {
+          "column": "U(S)ART",
+          "value": 6,
+          "color": "yellow"
+        },
+        {
+          "column": "I2S",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Comparator max speed (ns)",
+          "value": 65,
+          "color": "red"
+        },
+        {
+          "column": "16-Bit Digital Timers",
+          "value": 11,
+          "color": "yellow"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "Quadrature Encoder Interface",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (Bits)",
+          "value": 24,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": 10,
+          "color": "red"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": 9,
+          "color": "red"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": 16,
+          "color": "red"
+        },
+        {
+          "column": "Input Capture",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": 8,
+          "color": "red"
+        },
+        {
+          "column": "Motor Control PWM Outputs",
+          "value": 14,
+          "color": "red"
+        },
+        {
+          "column": "Windowed Watch Dog Timer (WWDT)",
+          "value": "Yes",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM2532JH01032",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M0+",
+          "color": "red"
+        },
+        {
+          "column": "CPU Speed (MIPS/DMIPS)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Packages",
+          "value": "TQFP",
+          "color": "red"
+        },
+        {
+          "column": "I2C",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "SPI",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "U(S)ART",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "I2S",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Comparator max speed (ns)",
+          "value": 65,
+          "color": "red"
+        },
+        {
+          "column": "16-Bit Digital Timers",
+          "value": 11,
+          "color": "yellow"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "Quadrature Encoder Interface",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (Bits)",
+          "value": 24,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": 10,
+          "color": "red"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": 9,
+          "color": "red"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": 16,
+          "color": "red"
+        },
+        {
+          "column": "Input Capture",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": 8,
+          "color": "red"
+        },
+        {
+          "column": "Motor Control PWM Outputs",
+          "value": 14,
+          "color": "red"
+        },
+        {
+          "column": "Windowed Watch Dog Timer (WWDT)",
+          "value": "Yes",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM2532JH00064",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M0+",
+          "color": "red"
+        },
+        {
+          "column": "CPU Speed (MIPS/DMIPS)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Packages",
+          "value": "TQFP, VQFN",
+          "color": "red"
+        },
+        {
+          "column": "I2C",
+          "value": 6,
+          "color": "yellow"
+        },
+        {
+          "column": "SPI",
+          "value": 6,
+          "color": "yellow"
+        },
+        {
+          "column": "U(S)ART",
+          "value": 6,
+          "color": "yellow"
+        },
+        {
+          "column": "I2S",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "IrDA",
+          "value": "Yes",
+          "color": "red"
+        },
+        {
+          "column": "Comparator max speed (ns)",
+          "value": 65,
+          "color": "red"
+        },
+        {
+          "column": "16-Bit Digital Timers",
+          "value": 11,
+          "color": "yellow"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "Quadrature Encoder Interface",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (Bits)",
+          "value": 24,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": 10,
+          "color": "red"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": 9,
+          "color": "red"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": 16,
+          "color": "red"
+        },
+        {
+          "column": "Input Capture",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": 8,
+          "color": "red"
+        },
+        {
+          "column": "Motor Control PWM Outputs",
+          "value": 14,
+          "color": "red"
+        },
+        {
+          "column": "Configurable Logic Cell (CLC/CCL)",
+          "value": 4,
+          "color": "red"
+        },
+        {
+          "column": "Windowed Watch Dog Timer (WWDT)",
+          "value": "Yes",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM1216LE00032",
+      "edits": [
+        {
+          "column": "Product",
+          "value": "PIC32CM1216LE00032",
+          "color": "red"
+        },
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M23",
+          "color": "red"
+        },
+        {
+          "column": "CPU Speed (MIPS/DMIPS)",
+          "value": 49,
+          "color": "yellow"
+        },
+        {
+          "column": "RAM KB (kilobyte)",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "Packages",
+          "value": "32\\TQFP32\\VQFN",
+          "color": "red"
+        },
+        {
+          "column": "USB",
+          "value": "None",
+          "color": "yellow"
+        },
+        {
+          "column": "Number of USB Modules",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "IrDA",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Comparator max speed (ns)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Quadrature Encoder Interface",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (Bits)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Motor Control PWM Outputs",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Configurable Logic Cell (CLC/CCL)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Peripheral Trigger Generator",
+          "value": "No",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM2532JH01064",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M0+",
+          "color": "red"
+        },
+        {
+          "column": "CPU Speed (MIPS/DMIPS)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Packages",
+          "value": "TQFP, VQFN",
+          "color": "red"
+        },
+        {
+          "column": "I2C",
+          "value": 6,
+          "color": "yellow"
+        },
+        {
+          "column": "SPI",
+          "value": 6,
+          "color": "yellow"
+        },
+        {
+          "column": "U(S)ART",
+          "value": 6,
+          "color": "yellow"
+        },
+        {
+          "column": "I2S",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Comparator max speed (ns)",
+          "value": 65,
+          "color": "red"
+        },
+        {
+          "column": "16-Bit Digital Timers",
+          "value": 11,
+          "color": "yellow"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "Quadrature Encoder Interface",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (Bits)",
+          "value": 24,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": 10,
+          "color": "red"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": 9,
+          "color": "red"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": 16,
+          "color": "red"
+        },
+        {
+          "column": "Input Capture",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": 8,
+          "color": "red"
+        },
+        {
+          "column": "Motor Control PWM Outputs",
+          "value": 14,
+          "color": "red"
+        },
+        {
+          "column": "Windowed Watch Dog Timer (WWDT)",
+          "value": "Yes",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM1216LS00032",
+      "edits": [
+        {
+          "column": "Product",
+          "value": "PIC32CM1216LS00032",
+          "color": "red"
+        },
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M23",
+          "color": "red"
+        },
+        {
+          "column": "CPU Speed (MIPS/DMIPS)",
+          "value": 49,
+          "color": "yellow"
+        },
+        {
+          "column": "RAM KB (kilobyte)",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "Packages",
+          "value": "32\\TQFP32\\VQFN",
+          "color": "red"
+        },
+        {
+          "column": "USB",
+          "value": "None",
+          "color": "yellow"
+        },
+        {
+          "column": "Number of USB Modules",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Comparator max speed (ns)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Quadrature Encoder Interface",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (Bits)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Motor Control PWM Outputs",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Peripheral Trigger Generator",
+          "value": "No",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM5164JH00032",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M0+",
+          "color": "red"
+        },
+        {
+          "column": "CPU Speed (MIPS/DMIPS)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Packages",
+          "value": "TQFP",
+          "color": "red"
+        },
+        {
+          "column": "I2C",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "SPI",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "U(S)ART",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "I2S",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "IrDA",
+          "value": "Yes",
+          "color": "red"
+        },
+        {
+          "column": "Comparator max speed (ns)",
+          "value": 65,
+          "color": "red"
+        },
+        {
+          "column": "16-Bit Digital Timers",
+          "value": 11,
+          "color": "yellow"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "Quadrature Encoder Interface",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (Bits)",
+          "value": 24,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": 10,
+          "color": "red"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": 9,
+          "color": "red"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": 16,
+          "color": "red"
+        },
+        {
+          "column": "Input Capture",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": 8,
+          "color": "red"
+        },
+        {
+          "column": "Motor Control PWM Outputs",
+          "value": 14,
+          "color": "red"
+        },
+        {
+          "column": "Configurable Logic Cell (CLC/CCL)",
+          "value": 4,
+          "color": "red"
+        },
+        {
+          "column": "Windowed Watch Dog Timer (WWDT)",
+          "value": "Yes",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM1216LE00048",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M23",
+          "color": "red"
+        },
+        {
+          "column": "CPU Speed (MIPS/DMIPS)",
+          "value": 49,
+          "color": "yellow"
+        },
+        {
+          "column": "RAM KB (kilobyte)",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "Packages",
+          "value": "48\\TQFP48\\VQFN",
+          "color": "red"
+        },
+        {
+          "column": "USB",
+          "value": "None",
+          "color": "yellow"
+        },
+        {
+          "column": "Number of USB Modules",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "IrDA",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Comparator max speed (ns)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Quadrature Encoder Interface",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (Bits)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Motor Control PWM Outputs",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Configurable Logic Cell (CLC/CCL)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Peripheral Trigger Generator",
+          "value": "No",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM5164JH01032",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M0+",
+          "color": "red"
+        },
+        {
+          "column": "CPU Speed (MIPS/DMIPS)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Packages",
+          "value": "TQFP",
+          "color": "red"
+        },
+        {
+          "column": "I2C",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "SPI",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "U(S)ART",
+          "value": 4,
+          "color": "yellow"
+        },
+        {
+          "column": "I2S",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Comparator max speed (ns)",
+          "value": 65,
+          "color": "red"
+        },
+        {
+          "column": "16-Bit Digital Timers",
+          "value": 11,
+          "color": "yellow"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "Quadrature Encoder Interface",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (Bits)",
+          "value": 24,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": 10,
+          "color": "red"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": 9,
+          "color": "red"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": 16,
+          "color": "red"
+        },
+        {
+          "column": "Input Capture",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": 8,
+          "color": "red"
+        },
+        {
+          "column": "Motor Control PWM Outputs",
+          "value": 14,
+          "color": "red"
+        },
+        {
+          "column": "Windowed Watch Dog Timer (WWDT)",
+          "value": "Yes",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM1216LS00048",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M23",
+          "color": "red"
+        },
+        {
+          "column": "CPU Speed (MIPS/DMIPS)",
+          "value": 49,
+          "color": "yellow"
+        },
+        {
+          "column": "RAM KB (kilobyte)",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "Packages",
+          "value": "48\\TQFP48\\VQFN",
+          "color": "red"
+        },
+        {
+          "column": "USB",
+          "value": "None",
+          "color": "yellow"
+        },
+        {
+          "column": "Number of USB Modules",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Comparator max speed (ns)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Quadrature Encoder Interface",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (Bits)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Motor Control PWM Outputs",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Peripheral Trigger Generator",
+          "value": "No",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM5164JH00048",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M0+",
+          "color": "red"
+        },
+        {
+          "column": "CPU Speed (MIPS/DMIPS)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Packages",
+          "value": "TQFP, VQFN",
+          "color": "red"
+        },
+        {
+          "column": "I2C",
+          "value": 6,
+          "color": "yellow"
+        },
+        {
+          "column": "SPI",
+          "value": 6,
+          "color": "yellow"
+        },
+        {
+          "column": "U(S)ART",
+          "value": 6,
+          "color": "yellow"
+        },
+        {
+          "column": "I2S",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "IrDA",
+          "value": "Yes",
+          "color": "red"
+        },
+        {
+          "column": "Comparator max speed (ns)",
+          "value": 65,
+          "color": "red"
+        },
+        {
+          "column": "16-Bit Digital Timers",
+          "value": 11,
+          "color": "yellow"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "Quadrature Encoder Interface",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (Bits)",
+          "value": 24,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": 10,
+          "color": "red"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": 9,
+          "color": "red"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": 16,
+          "color": "red"
+        },
+        {
+          "column": "Input Capture",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": 8,
+          "color": "red"
+        },
+        {
+          "column": "Motor Control PWM Outputs",
+          "value": 14,
+          "color": "red"
+        },
+        {
+          "column": "Configurable Logic Cell (CLC/CCL)",
+          "value": 4,
+          "color": "red"
+        },
+        {
+          "column": "Windowed Watch Dog Timer (WWDT)",
+          "value": "Yes",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM5164JH01048",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M0+",
+          "color": "red"
+        },
+        {
+          "column": "CPU Speed (MIPS/DMIPS)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Packages",
+          "value": "TQFP, VQFN",
+          "color": "red"
+        },
+        {
+          "column": "I2C",
+          "value": 6,
+          "color": "yellow"
+        },
+        {
+          "column": "SPI",
+          "value": 6,
+          "color": "yellow"
+        },
+        {
+          "column": "U(S)ART",
+          "value": 6,
+          "color": "yellow"
+        },
+        {
+          "column": "I2S",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Comparator max speed (ns)",
+          "value": 65,
+          "color": "red"
+        },
+        {
+          "column": "16-Bit Digital Timers",
+          "value": 11,
+          "color": "yellow"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "Quadrature Encoder Interface",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (Bits)",
+          "value": 24,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": 10,
+          "color": "red"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": 9,
+          "color": "red"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": 16,
+          "color": "red"
+        },
+        {
+          "column": "Input Capture",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": 8,
+          "color": "red"
+        },
+        {
+          "column": "Motor Control PWM Outputs",
+          "value": 14,
+          "color": "red"
+        },
+        {
+          "column": "Windowed Watch Dog Timer (WWDT)",
+          "value": "Yes",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CX1025SG41080",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "Cortex-M4F",
+          "color": "red"
+        },
+        {
+          "column": "Packages",
+          "value": "80\\WLCSP",
+          "color": "red"
+        },
+        {
+          "column": "Comparator max speed (ns)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Quadrature Encoder Interface",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (Bits)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Motor Control PWM Outputs",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Peripheral Trigger Generator",
+          "value": "No",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM5164JH00064",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M0+",
+          "color": "red"
+        },
+        {
+          "column": "CPU Speed (MIPS/DMIPS)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Packages",
+          "value": "TQFP, VQFN",
+          "color": "red"
+        },
+        {
+          "column": "I2C",
+          "value": 6,
+          "color": "yellow"
+        },
+        {
+          "column": "SPI",
+          "value": 6,
+          "color": "yellow"
+        },
+        {
+          "column": "U(S)ART",
+          "value": 6,
+          "color": "yellow"
+        },
+        {
+          "column": "I2S",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "IrDA",
+          "value": "Yes",
+          "color": "red"
+        },
+        {
+          "column": "Comparator max speed (ns)",
+          "value": 65,
+          "color": "red"
+        },
+        {
+          "column": "16-Bit Digital Timers",
+          "value": 11,
+          "color": "yellow"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "Quadrature Encoder Interface",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (Bits)",
+          "value": 24,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": 10,
+          "color": "red"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": 9,
+          "color": "red"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": 16,
+          "color": "red"
+        },
+        {
+          "column": "Input Capture",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": 8,
+          "color": "red"
+        },
+        {
+          "column": "Motor Control PWM Outputs",
+          "value": 14,
+          "color": "red"
+        },
+        {
+          "column": "Configurable Logic Cell (CLC/CCL)",
+          "value": 4,
+          "color": "red"
+        },
+        {
+          "column": "Windowed Watch Dog Timer (WWDT)",
+          "value": "Yes",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM2532LE00048",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M23",
+          "color": "red"
+        },
+        {
+          "column": "Packages",
+          "value": "48\\TQFP,48\\VQFN",
+          "color": "red"
+        },
+        {
+          "column": "IrDA",
+          "value": "Yes",
+          "color": "red"
+        },
+        {
+          "column": "Comparator max speed (ns)",
+          "value": 0,
+          "color": "red"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": 2,
+          "color": "red"
+        },
+        {
+          "column": "Quadrature Encoder Interface",
+          "value": 0,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (Bits)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": 0,
+          "color": "red"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": 0,
+          "color": "red"
+        },
+        {
+          "column": "Motor Control PWM Outputs",
+          "value": 0,
+          "color": "red"
+        },
+        {
+          "column": "Configurable Logic Cell (CLC/CCL)",
+          "value": 1,
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM2532JH00100",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M0+",
+          "color": "red"
+        },
+        {
+          "column": "CPU Speed (MIPS/DMIPS)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Packages",
+          "value": "TQFP",
+          "color": "red"
+        },
+        {
+          "column": "I2C",
+          "value": 8,
+          "color": "yellow"
+        },
+        {
+          "column": "SPI",
+          "value": 8,
+          "color": "yellow"
+        },
+        {
+          "column": "U(S)ART",
+          "value": 8,
+          "color": "yellow"
+        },
+        {
+          "column": "I2S",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "IrDA",
+          "value": "Yes",
+          "color": "red"
+        },
+        {
+          "column": "Comparator max speed (ns)",
+          "value": 65,
+          "color": "red"
+        },
+        {
+          "column": "16-Bit Digital Timers",
+          "value": 11,
+          "color": "yellow"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "Quadrature Encoder Interface",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (Bits)",
+          "value": 24,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": 10,
+          "color": "red"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": 9,
+          "color": "red"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": 16,
+          "color": "red"
+        },
+        {
+          "column": "Input Capture",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": 8,
+          "color": "red"
+        },
+        {
+          "column": "Motor Control PWM Outputs",
+          "value": 14,
+          "color": "red"
+        },
+        {
+          "column": "Configurable Logic Cell (CLC/CCL)",
+          "value": 4,
+          "color": "red"
+        },
+        {
+          "column": "Windowed Watch Dog Timer (WWDT)",
+          "value": "Yes",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM5164JH01064",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M0+",
+          "color": "red"
+        },
+        {
+          "column": "CPU Speed (MIPS/DMIPS)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Packages",
+          "value": "TQFP, VQFN",
+          "color": "red"
+        },
+        {
+          "column": "I2C",
+          "value": 6,
+          "color": "yellow"
+        },
+        {
+          "column": "SPI",
+          "value": 6,
+          "color": "yellow"
+        },
+        {
+          "column": "U(S)ART",
+          "value": 6,
+          "color": "yellow"
+        },
+        {
+          "column": "I2S",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Comparator max speed (ns)",
+          "value": 65,
+          "color": "red"
+        },
+        {
+          "column": "16-Bit Digital Timers",
+          "value": 11,
+          "color": "yellow"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "Quadrature Encoder Interface",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (Bits)",
+          "value": 24,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": 10,
+          "color": "red"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": 9,
+          "color": "red"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": 16,
+          "color": "red"
+        },
+        {
+          "column": "Input Capture",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": 8,
+          "color": "red"
+        },
+        {
+          "column": "Motor Control PWM Outputs",
+          "value": 14,
+          "color": "red"
+        },
+        {
+          "column": "Windowed Watch Dog Timer (WWDT)",
+          "value": "Yes",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM2532JH01100",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M0+",
+          "color": "red"
+        },
+        {
+          "column": "CPU Speed (MIPS/DMIPS)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Packages",
+          "value": "TQFP",
+          "color": "red"
+        },
+        {
+          "column": "I2C",
+          "value": 8,
+          "color": "yellow"
+        },
+        {
+          "column": "SPI",
+          "value": 8,
+          "color": "yellow"
+        },
+        {
+          "column": "U(S)ART",
+          "value": 8,
+          "color": "yellow"
+        },
+        {
+          "column": "I2S",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Comparator max speed (ns)",
+          "value": 65,
+          "color": "red"
+        },
+        {
+          "column": "16-Bit Digital Timers",
+          "value": 11,
+          "color": "yellow"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "Quadrature Encoder Interface",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (Bits)",
+          "value": 24,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": 10,
+          "color": "red"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": 9,
+          "color": "red"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": 16,
+          "color": "red"
+        },
+        {
+          "column": "Input Capture",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": 8,
+          "color": "red"
+        },
+        {
+          "column": "Motor Control PWM Outputs",
+          "value": 14,
+          "color": "red"
+        },
+        {
+          "column": "Windowed Watch Dog Timer (WWDT)",
+          "value": "Yes",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM6408MC00032",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M0+",
+          "color": "red"
+        },
+        {
+          "column": "CPU Speed (MIPS/DMIPS)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Packages",
+          "value": "TQFP, VQFN",
+          "color": "red"
+        },
+        {
+          "column": "I2C",
+          "value": 4,
+          "color": "red"
+        },
+        {
+          "column": "U(S)ART",
+          "value": 4,
+          "color": "red"
+        },
+        {
+          "column": "I2S",
+          "value": 0,
+          "color": "red"
+        },
+        {
+          "column": "ADC Resolution (bits)",
+          "value": 16,
+          "color": "red"
+        },
+        {
+          "column": "16-Bit Digital Timers",
+          "value": 8,
+          "color": "red"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "Quadrature Encoder Interface",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "PWM outputs (including complementary)",
+          "value": 24,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": 10,
+          "color": "red"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": 9,
+          "color": "red"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": 10,
+          "color": "red"
+        },
+        {
+          "column": "Input Capture",
+          "value": 10,
+          "color": "red"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": 5,
+          "color": "red"
+        },
+        {
+          "column": "Motor Control PWM Outputs",
+          "value": 14,
+          "color": "red"
+        },
+        {
+          "column": "Configurable Logic Cell Modules (CLC /CCL) Type",
+          "value": "CCL",
+          "color": "red"
+        },
+        {
+          "column": "Configurable Logic Cell (CLC/CCL)",
+          "value": 4,
+          "color": "red"
+        },
+        {
+          "column": "Windowed Watch Dog Timer (WWDT)",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Brown-Out Reset",
+          "value": "Yes",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM5164JH00100",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M0+",
+          "color": "red"
+        },
+        {
+          "column": "CPU Speed (MIPS/DMIPS)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Packages",
+          "value": "TQFP",
+          "color": "red"
+        },
+        {
+          "column": "I2C",
+          "value": 8,
+          "color": "yellow"
+        },
+        {
+          "column": "SPI",
+          "value": 8,
+          "color": "yellow"
+        },
+        {
+          "column": "U(S)ART",
+          "value": 8,
+          "color": "yellow"
+        },
+        {
+          "column": "I2S",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "IrDA",
+          "value": "Yes",
+          "color": "red"
+        },
+        {
+          "column": "Comparator max speed (ns)",
+          "value": 65,
+          "color": "red"
+        },
+        {
+          "column": "16-Bit Digital Timers",
+          "value": 11,
+          "color": "yellow"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "Quadrature Encoder Interface",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (Bits)",
+          "value": 24,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": 10,
+          "color": "red"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": 9,
+          "color": "red"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": 16,
+          "color": "red"
+        },
+        {
+          "column": "Input Capture",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": 8,
+          "color": "red"
+        },
+        {
+          "column": "Motor Control PWM Outputs",
+          "value": 14,
+          "color": "red"
+        },
+        {
+          "column": "Configurable Logic Cell (CLC/CCL)",
+          "value": 4,
+          "color": "red"
+        },
+        {
+          "column": "Windowed Watch Dog Timer (WWDT)",
+          "value": "Yes",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM5164JH01100",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M0+",
+          "color": "red"
+        },
+        {
+          "column": "CPU Speed (MIPS/DMIPS)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Packages",
+          "value": "TQFP",
+          "color": "red"
+        },
+        {
+          "column": "I2C",
+          "value": 8,
+          "color": "yellow"
+        },
+        {
+          "column": "SPI",
+          "value": 8,
+          "color": "yellow"
+        },
+        {
+          "column": "U(S)ART",
+          "value": 8,
+          "color": "yellow"
+        },
+        {
+          "column": "I2S",
+          "value": 0,
+          "color": "yellow"
+        },
+        {
+          "column": "Comparator max speed (ns)",
+          "value": 65,
+          "color": "red"
+        },
+        {
+          "column": "16-Bit Digital Timers",
+          "value": 11,
+          "color": "yellow"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "Quadrature Encoder Interface",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (Bits)",
+          "value": 24,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": 10,
+          "color": "red"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": 9,
+          "color": "red"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": 16,
+          "color": "red"
+        },
+        {
+          "column": "Input Capture",
+          "value": 16,
+          "color": "yellow"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": 8,
+          "color": "red"
+        },
+        {
+          "column": "Motor Control PWM Outputs",
+          "value": 14,
+          "color": "red"
+        },
+        {
+          "column": "Windowed Watch Dog Timer (WWDT)",
+          "value": "Yes",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM1216MC00032",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M0+",
+          "color": "red"
+        },
+        {
+          "column": "CPU Speed (MIPS/DMIPS)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Packages",
+          "value": "TQFP, VQFN",
+          "color": "red"
+        },
+        {
+          "column": "I2C",
+          "value": 4,
+          "color": "red"
+        },
+        {
+          "column": "U(S)ART",
+          "value": 4,
+          "color": "red"
+        },
+        {
+          "column": "I2S",
+          "value": 0,
+          "color": "red"
+        },
+        {
+          "column": "ADC Resolution (bits)",
+          "value": 16,
+          "color": "red"
+        },
+        {
+          "column": "16-Bit Digital Timers",
+          "value": 8,
+          "color": "red"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "Quadrature Encoder Interface",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "PWM outputs (including complementary)",
+          "value": 24,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": 10,
+          "color": "red"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": 9,
+          "color": "red"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": 10,
+          "color": "red"
+        },
+        {
+          "column": "Input Capture",
+          "value": 10,
+          "color": "red"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": 5,
+          "color": "red"
+        },
+        {
+          "column": "Motor Control PWM Outputs",
+          "value": 14,
+          "color": "red"
+        },
+        {
+          "column": "Configurable Logic Cell Modules (CLC /CCL) Type",
+          "value": "CCL",
+          "color": "red"
+        },
+        {
+          "column": "Configurable Logic Cell (CLC/CCL)",
+          "value": 4,
+          "color": "red"
+        },
+        {
+          "column": "Windowed Watch Dog Timer (WWDT)",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Brown-Out Reset",
+          "value": "Yes",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM6408MC00048",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M0+",
+          "color": "red"
+        },
+        {
+          "column": "CPU Speed (MIPS/DMIPS)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Packages",
+          "value": "TQFP, VQFN",
+          "color": "red"
+        },
+        {
+          "column": "I2C",
+          "value": 4,
+          "color": "red"
+        },
+        {
+          "column": "U(S)ART",
+          "value": 4,
+          "color": "red"
+        },
+        {
+          "column": "I2S",
+          "value": 0,
+          "color": "red"
+        },
+        {
+          "column": "ADC Resolution (bits)",
+          "value": 16,
+          "color": "red"
+        },
+        {
+          "column": "16-Bit Digital Timers",
+          "value": 8,
+          "color": "red"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "Quadrature Encoder Interface",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "PWM outputs (including complementary)",
+          "value": 24,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": 10,
+          "color": "red"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": 9,
+          "color": "red"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": 10,
+          "color": "red"
+        },
+        {
+          "column": "Input Capture",
+          "value": 10,
+          "color": "red"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": 5,
+          "color": "red"
+        },
+        {
+          "column": "Motor Control PWM Outputs",
+          "value": 14,
+          "color": "red"
+        },
+        {
+          "column": "Configurable Logic Cell Modules (CLC /CCL) Type",
+          "value": "CCL",
+          "color": "red"
+        },
+        {
+          "column": "Configurable Logic Cell (CLC/CCL)",
+          "value": 4,
+          "color": "red"
+        },
+        {
+          "column": "Windowed Watch Dog Timer (WWDT)",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Brown-Out Reset",
+          "value": "Yes",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM5164LE00048",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M23",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM1216MC00048",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M0+",
+          "color": "red"
+        },
+        {
+          "column": "CPU Speed (MIPS/DMIPS)",
+          "value": null,
+          "color": "red"
+        },
+        {
+          "column": "Packages",
+          "value": "TQFP, VQFN",
+          "color": "red"
+        },
+        {
+          "column": "I2C",
+          "value": 4,
+          "color": "red"
+        },
+        {
+          "column": "U(S)ART",
+          "value": 4,
+          "color": "red"
+        },
+        {
+          "column": "I2S",
+          "value": 0,
+          "color": "red"
+        },
+        {
+          "column": "ADC Resolution (bits)",
+          "value": 16,
+          "color": "red"
+        },
+        {
+          "column": "16-Bit Digital Timers",
+          "value": 8,
+          "color": "red"
+        },
+        {
+          "column": "32-Bit Digital Timers",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "Quadrature Encoder Interface",
+          "value": 1,
+          "color": "red"
+        },
+        {
+          "column": "PWM outputs (including complementary)",
+          "value": 24,
+          "color": "red"
+        },
+        {
+          "column": "PWM Resolution (ns)",
+          "value": 10,
+          "color": "red"
+        },
+        {
+          "column": "Number of PWM Time Bases",
+          "value": 9,
+          "color": "red"
+        },
+        {
+          "column": "Capture / Compare/PWM (CCP)",
+          "value": 10,
+          "color": "red"
+        },
+        {
+          "column": "Input Capture",
+          "value": 10,
+          "color": "red"
+        },
+        {
+          "column": "Multiple output CCP (MCCP)",
+          "value": 5,
+          "color": "red"
+        },
+        {
+          "column": "Motor Control PWM Outputs",
+          "value": 14,
+          "color": "red"
+        },
+        {
+          "column": "Configurable Logic Cell Modules (CLC /CCL) Type",
+          "value": "CCL",
+          "color": "red"
+        },
+        {
+          "column": "Configurable Logic Cell (CLC/CCL)",
+          "value": 4,
+          "color": "red"
+        },
+        {
+          "column": "Windowed Watch Dog Timer (WWDT)",
+          "value": "Yes",
+          "color": "yellow"
+        },
+        {
+          "column": "Brown-Out Reset",
+          "value": "Yes",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM5164LS00048",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M23",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM5164LE00064",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M23",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM5164LS00064",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M23",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM2532LS00048",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M23",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM2532LE00064",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M23",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM5164LE00100",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M23",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CZ2051CA70064",
+      "edits": [
+        {
+          "column": "Peripheral Trigger Generator",
+          "value": "No",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM2532LS00064",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M23",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM5164LS00100",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M23",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM2532LE00100",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M23",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM2532LS00100",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M23",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CZ2051CA70100",
+      "edits": [
+        {
+          "column": "Peripheral Trigger Generator",
+          "value": "No",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM5164LS60048",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M23",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM5164LS60064",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M23",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "part": "PIC32CM5164LS60100",
+      "edits": [
+        {
+          "column": "CPU",
+          "value": "ARM Cortex-M23",
+          "color": "red"
+        }
+      ]
+    }
+  ]
+}

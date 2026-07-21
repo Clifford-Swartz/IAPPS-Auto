@@ -1,0 +1,25 @@
+Targets: 5 part(s) (from #67, count 5)
+Log: logs/run-2026-05-28T17-23-32-142Z.jsonl
+
+=== PIC32CM2532LS00100 (1 edits) [LIVE] ===
+  >> Saved
+
+=== PIC32CZ2051CA70100 (1 edits) [LIVE] ===
+  ▾ pick "Peripheral Trigger Generator" = "No" (selected)
+  >> Saved
+
+=== PIC32CM5164LS60048 (1 edits) [LIVE] ===
+  >> Saved
+
+=== PIC32CM5164LS60064 (1 edits) [LIVE] ===
+  >> Saved
+
+=== PIC32CM5164LS60100 (1 edits) [LIVE] ===
+  >> Saved
+
+=== SUMMARY ===
+parts processed: 5
+actions: {
+  "picked_option": 1
+}
+log file: logs/run-2026-05-28T17-23-32-142Z.jsonl

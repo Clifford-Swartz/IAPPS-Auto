@@ -1,0 +1,43 @@
+{"t":1779982986848,"event":"part_start","part":"PIC32CM1216PL10064","dry":false}
+{"t":1779982990927,"event":"edit","part":"PIC32CM1216PL10064","column":"CPU Speed Max MHz (megahertz)","action":"filled_text","value":"24"}
+{"t":1779982991030,"event":"edit","part":"PIC32CM1216PL10064","column":"Auxiliary Flash (KB)","action":"filled_text","value":"8"}
+{"t":1779982992575,"event":"edit","part":"PIC32CM1216PL10064","column":"RAM KB (kilobyte)","action":"add_failed"}
+{"t":1779982995291,"event":"edit","part":"PIC32CM1216PL10064","column":"Multiple Flash Panels","action":"picked_option","value":"No","reason":"selected"}
+{"t":1779982997583,"event":"edit","part":"PIC32CM1216PL10064","column":"Packages","action":"filled_text","value":"SPDIP, SSOP, VQFN"}
+{"t":1779983000321,"event":"edit","part":"PIC32CM1216PL10064","column":"LIN","action":"picked_option","value":"Yes","reason":"selected"}
+{"t":1779983002618,"event":"edit","part":"PIC32CM1216PL10064","column":"CAN/CAN-FD","action":"filled_text","value":"0"}
+{"t":1779983005263,"event":"edit","part":"PIC32CM1216PL10064","column":"USB","action":"picked_option","value":"None","reason":"selected"}
+{"t":1779983007615,"event":"edit","part":"PIC32CM1216PL10064","column":"Number of USB Modules","action":"filled_text","value":"0"}
+{"t":1779983009826,"event":"edit","part":"PIC32CM1216PL10064","column":"I2S","action":"filled_text","value":"0"}
+{"t":1779983012585,"event":"edit","part":"PIC32CM1216PL10064","column":"IrDA","action":"picked_option","value":"Yes","reason":"selected"}
+{"t":1779983014954,"event":"edit","part":"PIC32CM1216PL10064","column":"Number of DACs","action":"filled_text","value":"0"}
+{"t":1779983017316,"event":"edit","part":"PIC32CM1216PL10064","column":"DAC Resolution (Bits)","action":"filled_text","value":"0"}
+{"t":1779983019567,"event":"edit","part":"PIC32CM1216PL10064","column":"DAC Outputs","action":"filled_text","value":"0"}
+{"t":1779983021847,"event":"edit","part":"PIC32CM1216PL10064","column":"Comparator max speed (ns)","action":"filled_text","value":"120"}
+{"t":1779983024077,"event":"edit","part":"PIC32CM1216PL10064","column":"Number of Op Amps","action":"filled_text","value":"0"}
+{"t":1779983026303,"event":"edit","part":"PIC32CM1216PL10064","column":"16-Bit Digital Timers","action":"filled_text","value":"4"}
+{"t":1779983026417,"event":"edit","part":"PIC32CM1216PL10064","column":"32-Bit Digital Timers","action":"filled_text","value":"1"}
+{"t":1779983028722,"event":"edit","part":"PIC32CM1216PL10064","column":"Quadrature Encoder Interface","action":"filled_text","value":"0"}
+{"t":1779983030929,"event":"edit","part":"PIC32CM1216PL10064","column":"PWM outputs (including complementary)","action":"filled_text","value":"10"}
+{"t":1779983033119,"event":"edit","part":"PIC32CM1216PL10064","column":"PWM Resolution (Bits)","action":"filled_text","value":"16"}
+{"t":1779983035351,"event":"edit","part":"PIC32CM1216PL10064","column":"PWM Resolution (ns)","action":"filled_text","value":"42"}
+{"t":1779983037615,"event":"edit","part":"PIC32CM1216PL10064","column":"Number of PWM Time Bases","action":"filled_text","value":"15"}
+{"t":1779983039784,"event":"edit","part":"PIC32CM1216PL10064","column":"Capture / Compare/PWM (CCP)","action":"filled_text","value":"10"}
+{"t":1779983042048,"event":"edit","part":"PIC32CM1216PL10064","column":"Input Capture","action":"filled_text","value":"10"}
+{"t":1779983044235,"event":"edit","part":"PIC32CM1216PL10064","column":"Single output CCP (SCCP)","action":"filled_text","value":"0"}
+{"t":1779983046504,"event":"edit","part":"PIC32CM1216PL10064","column":"Multiple output CCP (MCCP)","action":"filled_text","value":"4"}
+{"t":1779983048717,"event":"edit","part":"PIC32CM1216PL10064","column":"Motor Control PWM Outputs","action":"filled_text","value":"4"}
+{"t":1779983050910,"event":"edit","part":"PIC32CM1216PL10064","column":"Configurable Logic Cell (CLC/CCL)","action":"filled_text","value":"4"}
+{"t":1779983053598,"event":"edit","part":"PIC32CM1216PL10064","column":"Hardware Touch Peripheral","action":"picked_option","value":"PTC","reason":"selected"}
+{"t":1779983056261,"event":"edit","part":"PIC32CM1216PL10064","column":"Peripheral Trigger Generator","action":"picked_option","value":"No","reason":"selected"}
+{"t":1779983058955,"event":"edit","part":"PIC32CM1216PL10064","column":"Watch Dog Timer","action":"picked_option","value":"Yes","reason":"selected"}
+{"t":1779983061607,"event":"edit","part":"PIC32CM1216PL10064","column":"Windowed Watch Dog Timer (WWDT)","action":"picked_option","value":"Yes","reason":"selected"}
+{"t":1779983064299,"event":"edit","part":"PIC32CM1216PL10064","column":"Power On Reset","action":"picked_option","value":"Yes","reason":"selected"}
+{"t":1779983066911,"event":"edit","part":"PIC32CM1216PL10064","column":"Brown-Out Reset","action":"pick_failed","value":"Yes","reason":"no_matching_option","available":["None","BOR","Programmable BOR"]}
+{"t":1779983069488,"event":"edit","part":"PIC32CM1216PL10064","column":"Vbat/Vddbu battery backup","action":"picked_option","value":"No","reason":"selected"}
+{"t":1779983069612,"event":"edit","part":"PIC32CM1216PL10064","column":"TempRange Max","action":"filled_text","value":"125"}
+{"t":1779983069734,"event":"edit","part":"PIC32CM1216PL10064","column":"TempRange Min","action":"filled_text","value":"-40"}
+{"t":1779983069847,"event":"edit","part":"PIC32CM1216PL10064","column":"Operation Voltage Max.(V)","action":"filled_text","value":"5.5"}
+{"t":1779983069954,"event":"edit","part":"PIC32CM1216PL10064","column":"Operation Voltage Min.(V)","action":"filled_text","value":"1.8"}
+{"t":1779983072609,"event":"edit","part":"PIC32CM1216PL10064","column":"Hardware RTCC/RTC","action":"picked_option","value":"Yes","reason":"selected"}
+{"t":1779983072611,"event":"part_done","part":"PIC32CM1216PL10064"}

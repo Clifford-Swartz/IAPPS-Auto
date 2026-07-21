@@ -1,0 +1,207 @@
+Targets: 10 part(s) (from #37, count 10)
+Log: logs/run-2026-05-28T16-53-50-771Z.jsonl
+
+=== PIC32CM1216LS00032 (17 edits) [LIVE] ===
+  · set  "CPU Speed (MIPS/DMIPS)" = "49"
+  · set  "RAM KB (kilobyte)" = "16"
+  · set  "Packages" = "32\TQFP32\VQFN"
+  ▾ pick "USB" = "None" (selected)
+  · set  "Number of USB Modules" = "0"
+  ~ skip "Comparator max speed (ns)" = null (junk/blank value)
+  ~ skip "32-Bit Digital Timers" = null (junk/blank value)
+  ~ skip "Quadrature Encoder Interface" = null (junk/blank value)
+  ~ skip "PWM Resolution (Bits)" = null (junk/blank value)
+  ~ skip "PWM Resolution (ns)" = null (junk/blank value)
+  ~ skip "Number of PWM Time Bases" = null (junk/blank value)
+  ~ skip "Capture / Compare/PWM (CCP)" = null (junk/blank value)
+  ~ skip "Multiple output CCP (MCCP)" = null (junk/blank value)
+  ~ skip "Motor Control PWM Outputs" = null (junk/blank value)
+  ▾ pick "Peripheral Trigger Generator" = "No" (selected)
+  >> Saved
+
+=== PIC32CM5164JH00032 (21 edits) [LIVE] ===
+  ~ skip "CPU Speed (MIPS/DMIPS)" = null (junk/blank value)
+  · set  "Packages" = "TQFP"
+  · set  "I2C" = "4"
+  · set  "SPI" = "4"
+  · set  "U(S)ART" = "4"
+  · set  "I2S" = "0"
+  ▾ pick "IrDA" = "Yes" (selected)
+  · set  "Comparator max speed (ns)" = "65"
+  · set  "16-Bit Digital Timers" = "11"
+  · set  "32-Bit Digital Timers" = "1"
+  · set  "Quadrature Encoder Interface" = "1"
+  · set  "PWM Resolution (Bits)" = "24"
+  · set  "PWM Resolution (ns)" = "10"
+  · set  "Number of PWM Time Bases" = "9"
+  · set  "Capture / Compare/PWM (CCP)" = "16"
+  · set  "Input Capture" = "16"
+  · set  "Multiple output CCP (MCCP)" = "8"
+  · set  "Motor Control PWM Outputs" = "14"
+  · set  "Configurable Logic Cell (CLC/CCL)" = "4"
+  ▾ pick "Windowed Watch Dog Timer (WWDT)" = "Yes" (selected)
+  >> Saved
+
+=== PIC32CM1216LE00048 (18 edits) [LIVE] ===
+  · set  "CPU Speed (MIPS/DMIPS)" = "49"
+  · set  "RAM KB (kilobyte)" = "16"
+  · set  "Packages" = "48\TQFP48\VQFN"
+  ▾ pick "USB" = "None" (selected)
+  · set  "Number of USB Modules" = "0"
+  ~ skip "IrDA" = null (junk/blank value)
+  ~ skip "Comparator max speed (ns)" = null (junk/blank value)
+  ~ skip "32-Bit Digital Timers" = null (junk/blank value)
+  ~ skip "Quadrature Encoder Interface" = null (junk/blank value)
+  ~ skip "PWM Resolution (Bits)" = null (junk/blank value)
+  ~ skip "PWM Resolution (ns)" = null (junk/blank value)
+  ~ skip "Number of PWM Time Bases" = null (junk/blank value)
+  ~ skip "Capture / Compare/PWM (CCP)" = null (junk/blank value)
+  ~ skip "Multiple output CCP (MCCP)" = null (junk/blank value)
+  ~ skip "Motor Control PWM Outputs" = null (junk/blank value)
+  ~ skip "Configurable Logic Cell (CLC/CCL)" = null (junk/blank value)
+  ▾ pick "Peripheral Trigger Generator" = "No" (selected)
+  >> Saved
+
+=== PIC32CM5164JH01032 (19 edits) [LIVE] ===
+  ~ skip "CPU Speed (MIPS/DMIPS)" = null (junk/blank value)
+  · set  "Packages" = "TQFP"
+  · set  "I2C" = "4"
+  · set  "SPI" = "4"
+  · set  "U(S)ART" = "4"
+  · set  "I2S" = "0"
+  · set  "Comparator max speed (ns)" = "65"
+  · set  "16-Bit Digital Timers" = "11"
+  · set  "32-Bit Digital Timers" = "1"
+  · set  "Quadrature Encoder Interface" = "1"
+  · set  "PWM Resolution (Bits)" = "24"
+  · set  "PWM Resolution (ns)" = "10"
+  · set  "Number of PWM Time Bases" = "9"
+  · set  "Capture / Compare/PWM (CCP)" = "16"
+  · set  "Input Capture" = "16"
+  · set  "Multiple output CCP (MCCP)" = "8"
+  · set  "Motor Control PWM Outputs" = "14"
+  ▾ pick "Windowed Watch Dog Timer (WWDT)" = "Yes" (selected)
+  >> Saved
+
+=== PIC32CM1216LS00048 (16 edits) [LIVE] ===
+  · set  "CPU Speed (MIPS/DMIPS)" = "49"
+  · set  "RAM KB (kilobyte)" = "16"
+  · set  "Packages" = "48\TQFP48\VQFN"
+  ▾ pick "USB" = "None" (selected)
+  · set  "Number of USB Modules" = "0"
+  ~ skip "Comparator max speed (ns)" = null (junk/blank value)
+  ~ skip "32-Bit Digital Timers" = null (junk/blank value)
+  ~ skip "Quadrature Encoder Interface" = null (junk/blank value)
+  ~ skip "PWM Resolution (Bits)" = null (junk/blank value)
+  ~ skip "PWM Resolution (ns)" = null (junk/blank value)
+  ~ skip "Number of PWM Time Bases" = null (junk/blank value)
+  ~ skip "Capture / Compare/PWM (CCP)" = null (junk/blank value)
+  ~ skip "Multiple output CCP (MCCP)" = null (junk/blank value)
+  ~ skip "Motor Control PWM Outputs" = null (junk/blank value)
+  ▾ pick "Peripheral Trigger Generator" = "No" (selected)
+  >> Saved
+
+=== PIC32CM5164JH00048 (21 edits) [LIVE] ===
+  ~ skip "CPU Speed (MIPS/DMIPS)" = null (junk/blank value)
+  · set  "Packages" = "TQFP, VQFN"
+  · set  "I2C" = "6"
+  · set  "SPI" = "6"
+  · set  "U(S)ART" = "6"
+  · set  "I2S" = "0"
+  ▾ pick "IrDA" = "Yes" (selected)
+  · set  "Comparator max speed (ns)" = "65"
+  · set  "16-Bit Digital Timers" = "11"
+  · set  "32-Bit Digital Timers" = "1"
+  · set  "Quadrature Encoder Interface" = "1"
+  · set  "PWM Resolution (Bits)" = "24"
+  · set  "PWM Resolution (ns)" = "10"
+  · set  "Number of PWM Time Bases" = "9"
+  · set  "Capture / Compare/PWM (CCP)" = "16"
+  · set  "Input Capture" = "16"
+  · set  "Multiple output CCP (MCCP)" = "8"
+  · set  "Motor Control PWM Outputs" = "14"
+  · set  "Configurable Logic Cell (CLC/CCL)" = "4"
+  ▾ pick "Windowed Watch Dog Timer (WWDT)" = "Yes" (selected)
+  >> Saved
+
+=== PIC32CM5164JH01048 (19 edits) [LIVE] ===
+  ~ skip "CPU Speed (MIPS/DMIPS)" = null (junk/blank value)
+  · set  "Packages" = "TQFP, VQFN"
+  · set  "I2C" = "6"
+  · set  "SPI" = "6"
+  · set  "U(S)ART" = "6"
+  · set  "I2S" = "0"
+  · set  "Comparator max speed (ns)" = "65"
+  · set  "16-Bit Digital Timers" = "11"
+  · set  "32-Bit Digital Timers" = "1"
+  · set  "Quadrature Encoder Interface" = "1"
+  · set  "PWM Resolution (Bits)" = "24"
+  · set  "PWM Resolution (ns)" = "10"
+  · set  "Number of PWM Time Bases" = "9"
+  · set  "Capture / Compare/PWM (CCP)" = "16"
+  · set  "Input Capture" = "16"
+  · set  "Multiple output CCP (MCCP)" = "8"
+  · set  "Motor Control PWM Outputs" = "14"
+  ▾ pick "Windowed Watch Dog Timer (WWDT)" = "Yes" (selected)
+  >> Saved
+
+=== PIC32CX1025SG41080 (12 edits) [LIVE] ===
+  · set  "Packages" = "80\WLCSP"
+  ~ skip "Comparator max speed (ns)" = null (junk/blank value)
+  ~ skip "32-Bit Digital Timers" = null (junk/blank value)
+  ~ skip "Quadrature Encoder Interface" = null (junk/blank value)
+  ~ skip "PWM Resolution (Bits)" = null (junk/blank value)
+  ~ skip "PWM Resolution (ns)" = null (junk/blank value)
+  ~ skip "Number of PWM Time Bases" = null (junk/blank value)
+  ~ skip "Capture / Compare/PWM (CCP)" = null (junk/blank value)
+  ~ skip "Multiple output CCP (MCCP)" = null (junk/blank value)
+  ~ skip "Motor Control PWM Outputs" = null (junk/blank value)
+  ▾ pick "Peripheral Trigger Generator" = "No" (selected)
+  >> Saved
+
+=== PIC32CM5164JH00064 (21 edits) [LIVE] ===
+  ~ skip "CPU Speed (MIPS/DMIPS)" = null (junk/blank value)
+  · set  "Packages" = "TQFP, VQFN"
+  · set  "I2C" = "6"
+  · set  "SPI" = "6"
+  · set  "U(S)ART" = "6"
+  · set  "I2S" = "0"
+  ▾ pick "IrDA" = "Yes" (selected)
+  · set  "Comparator max speed (ns)" = "65"
+  · set  "16-Bit Digital Timers" = "11"
+  · set  "32-Bit Digital Timers" = "1"
+  · set  "Quadrature Encoder Interface" = "1"
+  · set  "PWM Resolution (Bits)" = "24"
+  · set  "PWM Resolution (ns)" = "10"
+  · set  "Number of PWM Time Bases" = "9"
+  · set  "Capture / Compare/PWM (CCP)" = "16"
+  · set  "Input Capture" = "16"
+  · set  "Multiple output CCP (MCCP)" = "8"
+  · set  "Motor Control PWM Outputs" = "14"
+  · set  "Configurable Logic Cell (CLC/CCL)" = "4"
+  ▾ pick "Windowed Watch Dog Timer (WWDT)" = "Yes" (selected)
+  >> Saved
+
+=== PIC32CM2532LE00048 (13 edits) [LIVE] ===
+  · set  "Packages" = "48\TQFP,48\VQFN"
+  ▾ pick "IrDA" = "Yes" (already_set)
+  · set  "Comparator max speed (ns)" = "0"
+  · set  "32-Bit Digital Timers" = "2"
+  · set  "Quadrature Encoder Interface" = "0"
+  ~ skip "PWM Resolution (Bits)" = null (junk/blank value)
+  ~ skip "PWM Resolution (ns)" = null (junk/blank value)
+  · set  "Number of PWM Time Bases" = "0"
+  ~ skip "Capture / Compare/PWM (CCP)" = null (junk/blank value)
+  · set  "Multiple output CCP (MCCP)" = "0"
+  · set  "Motor Control PWM Outputs" = "0"
+  · set  "Configurable Logic Cell (CLC/CCL)" = "1"
+  >> Saved
+
+=== SUMMARY ===
+parts processed: 10
+actions: {
+  "filled_text": 104,
+  "picked_option": 16,
+  "skipped_value": 46
+}
+log file: logs/run-2026-05-28T16-53-50-771Z.jsonl

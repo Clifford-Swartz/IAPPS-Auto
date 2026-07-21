@@ -1,0 +1,951 @@
+{
+  "url": "http://iapps/ProductManager/#/ParametricConfig/PIC32CM1216PL10064",
+  "leftLibraryCount": 183,
+  "rightRowCount": 35,
+  "leftLibrary": [
+    {
+      "name": "# of BiSS Interfaces",
+      "key": "BiSS Interface"
+    },
+    {
+      "name": "10/100 Ethernet MAC",
+      "key": "EthernetType1_New"
+    },
+    {
+      "name": "10/100/1000 Ethernet MAC",
+      "key": "EthernetType2"
+    },
+    {
+      "name": "16-Bit Digital Timers",
+      "key": "DigitalTimerQty_16bit"
+    },
+    {
+      "name": "32-Bit Digital Timers",
+      "key": "DigitalTimerQty_32bit"
+    },
+    {
+      "name": "5k Pricing",
+      "key": "Pricing"
+    },
+    {
+      "name": "8-Bit Digital Timers",
+      "key": "DigitalTimerQty_8bit"
+    },
+    {
+      "name": "Active Die Shield",
+      "key": "ACTDieShield"
+    },
+    {
+      "name": "ADC Channels",
+      "key": "noofchannels"
+    },
+    {
+      "name": "ADC Modules",
+      "key": "ADCnvrt"
+    },
+    {
+      "name": "ADC Resolution (bits)",
+      "key": "ADCBit"
+    },
+    {
+      "name": "ADC Sample/Hold",
+      "key": "MaxADCSampleHold"
+    },
+    {
+      "name": "ADC Sampling Rate (ksps)",
+      "key": "ADCSmpRateksps"
+    },
+    {
+      "name": "ADC With Computation",
+      "key": "ADCMathPak"
+    },
+    {
+      "name": "ADC with Enhanced Features",
+      "key": "ADCwithEnhancedFeatures"
+    },
+    {
+      "name": "ADC2 Resolution (bits) Max GB gigabyte GB (gigabyte)",
+      "key": "ADCBit2"
+    },
+    {
+      "name": "ADC2 Sampling Rate (ksps)",
+      "key": "ADCSmpRateksps2"
+    },
+    {
+      "name": "AEUSART1",
+      "key": "AEUSART"
+    },
+    {
+      "name": "Angular Timer",
+      "key": "AngularTimer"
+    },
+    {
+      "name": "Anti-Tampering Inputs",
+      "key": "AntiTamperingInputs"
+    },
+    {
+      "name": "ARM Neon",
+      "key": "ARMNeon"
+    },
+    {
+      "name": "ARM Trust Zone",
+      "key": "ARMTrustZone"
+    },
+    {
+      "name": "Automotive Capable",
+      "key": "AutomotiveCapable_New"
+    },
+    {
+      "name": "Automotive Qualified",
+      "key": "AutomotiveQualified"
+    },
+    {
+      "name": "Automotive Recommended",
+      "key": "Automotive"
+    },
+    {
+      "name": "Auxiliary Flash (KB)",
+      "key": "auxflash"
+    },
+    {
+      "name": "Boot Memory",
+      "key": "BootMemory"
+    },
+    {
+      "name": "Bootload capable",
+      "key": "SelfWrite"
+    },
+    {
+      "name": "Brown-Out Reset",
+      "key": "PBOR"
+    },
+    {
+      "name": "Camera Interface",
+      "key": "CameraInterface"
+    },
+    {
+      "name": "CAN/CAN-FD",
+      "key": "CAN"
+    },
+    {
+      "name": "Cap. Touch Channels",
+      "key": "CapTouchCH"
+    },
+    {
+      "name": "Capture / Compare/PWM (CCP)",
+      "key": "CCP"
+    },
+    {
+      "name": "Category",
+      "key": "Microcontrollers And Processors"
+    },
+    {
+      "name": "Chip-level Tamper Detection",
+      "key": "ChipTamperDetect"
+    },
+    {
+      "name": "Class B Safety Library",
+      "key": "ClassB"
+    },
+    {
+      "name": "Class D Amplifier Outputs",
+      "key": "ClassDAmplifier"
+    },
+    {
+      "name": "CLB(Number of Logic Elements)",
+      "key": "CLB"
+    },
+    {
+      "name": "Code-Guard Security",
+      "key": "CodeGuardSecurity"
+    },
+    {
+      "name": "CODEC Interface (I2S, AC97)",
+      "key": "Codec"
+    },
+    {
+      "name": "Comparator max speed (ns)",
+      "key": "ComparatorsSpeed"
+    },
+    {
+      "name": "Configurable Logic Cell (CLC/CCL)",
+      "key": "CLC"
+    },
+    {
+      "name": "Configurable Logic Cell Modules (CLC /CCL) Type",
+      "key": "CLCType"
+    },
+    {
+      "name": "CPU Speed (MIPS/DMIPS)",
+      "key": "CPUSpeed"
+    },
+    {
+      "name": "CPU Speed Max MHz (megahertz)",
+      "key": "MaxSpeed"
+    },
+    {
+      "name": "Crypto Engine",
+      "key": "securityAuth"
+    },
+    {
+      "name": "DAC Outputs",
+      "key": "DAChannels"
+    },
+    {
+      "name": "DAC Resolution (Bits)",
+      "key": "DABits"
+    },
+    {
+      "name": "Dashboard",
+      "key": "MCHP Direct"
+    },
+    {
+      "name": "Data EEPROM (bytes)",
+      "key": "DataMemory"
+    },
+    {
+      "name": "Data Signal Modulator (DSM)",
+      "key": "DataSignalModulator"
+    },
+    {
+      "name": "Debug Interface",
+      "key": "DebugInterface"
+    },
+    {
+      "name": "Diff ADC Inputs",
+      "key": "DiffADCInputs"
+    },
+    {
+      "name": "Direct Memory Access (DMA) Channels",
+      "key": "dmac"
+    },
+    {
+      "name": "ECC bits on NAND interface",
+      "key": "ECCBits"
+    },
+    {
+      "name": "ECC Program Flash (Error Correction Code)",
+      "key": "ECCFlash"
+    },
+    {
+      "name": "Enhanced Capture/Compare/PWM (ECCP)",
+      "key": "ECCP"
+    },
+    {
+      "name": "Environmental Monitors",
+      "key": "EnvironmentalMonitors"
+    },
+    {
+      "name": "Ethernet",
+      "key": "ethernet"
+    },
+    {
+      "name": "Ethernet PTP & AVB Support",
+      "key": "EthernetSupport"
+    },
+    {
+      "name": "Event System Channels",
+      "key": "EventSystemChannels"
+    },
+    {
+      "name": "Ext. DRAM Bus",
+      "key": "DRAMBus"
+    },
+    {
+      "name": "Ext. DRAM Interface",
+      "key": "DRAMMemory"
+    },
+    {
+      "name": "External Memory Bus Interface",
+      "key": "EMA"
+    },
+    {
+      "name": "External Memory Encryption/Descryption",
+      "key": "ExtMemoryProtection"
+    },
+    {
+      "name": "Functional Safety Ready",
+      "key": "FunctionalSafetyReady"
+    },
+    {
+      "name": "Functional Safety Ready/Compliant",
+      "key": "Functional_Safety_Ready_Compliant"
+    },
+    {
+      "name": "FunctionalSafetySupport",
+      "key": "FunctionalSafetyStandards"
+    },
+    {
+      "name": "Gate Driver Sleep Mode Wake-up Pin",
+      "key": "GateDriverSleepModeWUPin"
+    },
+    {
+      "name": "Graphic LCD Interface",
+      "key": "GraphicLCDOverlay"
+    },
+    {
+      "name": "Graphics Controller/GPU",
+      "key": "graphcont"
+    },
+    {
+      "name": "H/W Video Decoder",
+      "key": "VideoDecoder"
+    },
+    {
+      "name": "Hardware Cap Voltage Divider",
+      "key": "cvd"
+    },
+    {
+      "name": "Hardware Core Independent Touch Sensing",
+      "key": "CapacitiveTouchSensing"
+    },
+    {
+      "name": "Hardware Crypto Graphic Features",
+      "key": "HardwareCryptoGraphicFeatures"
+    },
+    {
+      "name": "Hardware Direct Touch Channel Buttons",
+      "key": "DirectTouchButtons"
+    },
+    {
+      "name": "Hardware Limit Timer",
+      "key": "HLT"
+    },
+    {
+      "name": "Hardware QTouch Acquisition",
+      "key": "HardwareQTouchAcquisition"
+    },
+    {
+      "name": "Hardware RTCC/RTC",
+      "key": "HardwareRTCC"
+    },
+    {
+      "name": "Hardware Touch Matrix Nodes",
+      "key": "TouchMatrixNodes"
+    },
+    {
+      "name": "Hardware Touch Peripheral",
+      "key": "HardwareTouchPeripheral"
+    },
+    {
+      "name": "I/O Pins Max",
+      "key": "IOPins"
+    },
+    {
+      "name": "Input Capture",
+      "key": "mtrlcntrlinputcapture"
+    },
+    {
+      "name": "Int. Bootstrap Diodes",
+      "key": "IntBootstrapDiodes"
+    },
+    {
+      "name": "Int. Charge Pump",
+      "key": "IntChargePump"
+    },
+    {
+      "name": "Int. DRAM Type",
+      "key": "DRAMType"
+    },
+    {
+      "name": "Int. LDO Voltage Regulator Max °C/W degrees Celsius per watt °C/W (degrees Celsius per watt)",
+      "key": "IntLDOVolRegulator"
+    },
+    {
+      "name": "Integrity Check Monitor (ICM)",
+      "key": "IntegrityCheckMonitor"
+    },
+    {
+      "name": "Internal DRAM MB (megabyte)",
+      "key": "DRAMAmount"
+    },
+    {
+      "name": "Internal Oscillator",
+      "key": "OscillatorMHz"
+    },
+    {
+      "name": "Internal Oscillator Active Clock Tuning",
+      "key": "ActiveClockTuning"
+    },
+    {
+      "name": "Internal Voltage Reference (Bandgap)",
+      "key": "BandgapReference"
+    },
+    {
+      "name": "IO Integrity Monitors (# of pins)",
+      "key": "IO Integrity Monitors"
+    },
+    {
+      "name": "JTAG Max TB (terabyte)",
+      "key": "JTAG"
+    },
+    {
+      "name": "L1 Cache Memory (Data) (KB)",
+      "key": "L1Data"
+    },
+    {
+      "name": "L1 Cache Memory (Instructions) (KB)",
+      "key": "L1Instructions"
+    },
+    {
+      "name": "L2 Cache",
+      "key": "L2Cache"
+    },
+    {
+      "name": "Low Power",
+      "key": "nWXLP"
+    },
+    {
+      "name": "Low Voltage Detection",
+      "key": "PLVD"
+    },
+    {
+      "name": "Max 12 Bit Digital Timers",
+      "key": "DigitalTimerQty_12bit"
+    },
+    {
+      "name": "MOSFET Gate Driver Arrangement",
+      "key": "MOSFETGateDriverArg"
+    },
+    {
+      "name": "Motor Control PWM Outputs",
+      "key": "mtrlcntrlpwmchannels"
+    },
+    {
+      "name": "MSSP(SPI/I2C)",
+      "key": "MSSP"
+    },
+    {
+      "name": "Multiple Flash Panels",
+      "key": "dualbootflashwrite"
+    },
+    {
+      "name": "Multiple output CCP (MCCP)",
+      "key": "MCCP"
+    },
+    {
+      "name": "MVIO Pins",
+      "key": "MVIOpins"
+    },
+    {
+      "name": "NAND Interface",
+      "key": "NANDInterface"
+    },
+    {
+      "name": "Number of Comparators",
+      "key": "Comparators"
+    },
+    {
+      "name": "Number of Cores",
+      "key": "NumberOfCores"
+    },
+    {
+      "name": "Number of DACs",
+      "key": "DACnvrt"
+    },
+    {
+      "name": "Number of EBIs",
+      "key": "EBIS"
+    },
+    {
+      "name": "Number of Ethernet Ports",
+      "key": "EthernetAVB"
+    },
+    {
+      "name": "Number of Op Amps",
+      "key": "OpAmp"
+    },
+    {
+      "name": "Number of PWM Time Bases",
+      "key": "NoPWMTimeBases"
+    },
+    {
+      "name": "Number of SENT Modules",
+      "key": "NumSENTModules"
+    },
+    {
+      "name": "Number of USB Modules",
+      "key": "USBChannels"
+    },
+    {
+      "name": "Numerically Controlled Oscillator (NCO)",
+      "key": "NCO"
+    },
+    {
+      "name": "Operation Voltage Max.(V)",
+      "key": "OperationVoltageMax"
+    },
+    {
+      "name": "Operation Voltage Min.(V)",
+      "key": "OperationVoltageMin"
+    },
+    {
+      "name": "Output Compare Channels",
+      "key": "OutputCompareChannels"
+    },
+    {
+      "name": "Over-temperature Shut-down",
+      "key": "OverTempShutDown"
+    },
+    {
+      "name": "Over-voltage Lockout",
+      "key": "OverVoltageLockout"
+    },
+    {
+      "name": "Parallel Port",
+      "key": "PSP"
+    },
+    {
+      "name": "Part Family",
+      "key": "PartFamily"
+    },
+    {
+      "name": "Part Prefix",
+      "key": "PreFix"
+    },
+    {
+      "name": "PCB Area Min",
+      "key": "minPCBArea"
+    },
+    {
+      "name": "Peak Driver Output Current (Ampere)",
+      "key": "PeakDriverOutputCurrent"
+    },
+    {
+      "name": "Peripheral Pin Select / Pin Muxing",
+      "key": "crossbar"
+    },
+    {
+      "name": "Peripheral Trigger Generator",
+      "key": "PTG"
+    },
+    {
+      "name": "Pincount",
+      "key": "pincount"
+    },
+    {
+      "name": "Post Quantum Cryptography",
+      "key": "Post Quantum Crypto"
+    },
+    {
+      "name": "Power On Reset",
+      "key": "poweronreset"
+    },
+    {
+      "name": "Product DataProduct ConfigurationSummary And FeaturesParametric Columns",
+      "key": "Media Manager"
+    },
+    {
+      "name": "Product Help Guide",
+      "key": "Preview"
+    },
+    {
+      "name": "Product Name",
+      "key": "ProductName"
+    },
+    {
+      "name": "Program Memory size (KB)",
+      "key": "Bytes"
+    },
+    {
+      "name": "Programmable Dead-time & Fault Blanking-time",
+      "key": "ProgDTFBT"
+    },
+    {
+      "name": "Programmable Gain Amp (PGA)",
+      "key": "PGAOpAmp"
+    },
+    {
+      "name": "PWM outputs (including complementary)",
+      "key": "MaxPWMoutputs"
+    },
+    {
+      "name": "PWM Resolution (Bits)",
+      "key": "PWMresolutions"
+    },
+    {
+      "name": "PWM Resolution (ns)",
+      "key": "PWMResolutionTime"
+    },
+    {
+      "name": "PWM Switching Frequency",
+      "key": "PWMSwitchingFreq"
+    },
+    {
+      "name": "Quadrature Encoder Interface",
+      "key": "mtrlcntrlquadratureencoder"
+    },
+    {
+      "name": "RAM Bytes",
+      "key": "RAM"
+    },
+    {
+      "name": "RAM KB (kilobyte)",
+      "key": "RAMKB"
+    },
+    {
+      "name": "Random Number Generator",
+      "key": "RandomNumGen"
+    },
+    {
+      "name": "Resistive Touch Screen",
+      "key": "ResistiveTouchScreen"
+    },
+    {
+      "name": "RS-485",
+      "key": "RS485"
+    },
+    {
+      "name": "SDIO/SD-CARD/eMMC",
+      "key": "SDeMMC"
+    },
+    {
+      "name": "Secure Boot with Flash OTP",
+      "key": "SecureBootWithFlashOTP"
+    },
+    {
+      "name": "Secure Bootloader",
+      "key": "BootLoader"
+    },
+    {
+      "name": "Secure Debug",
+      "key": "SecureDebug"
+    },
+    {
+      "name": "Secure Key Storage",
+      "key": "SecureKeyStor"
+    },
+    {
+      "name": "Secure Key Storage (bits)",
+      "key": "KeyStorage"
+    },
+    {
+      "name": "Secure Subsystem",
+      "key": "SecureSubsystem"
+    },
+    {
+      "name": "Security Use Cases",
+      "key": "SecurityUseCases"
+    },
+    {
+      "name": "Segmented LCD (# of segments)",
+      "key": "SegmentLCD"
+    },
+    {
+      "name": "Shoot-through/OC/SC Protection",
+      "key": "STOCSCProtection"
+    },
+    {
+      "name": "Signal Measurement Timer",
+      "key": "SMT"
+    },
+    {
+      "name": "Single output CCP (SCCP)",
+      "key": "SCCP"
+    },
+    {
+      "name": "Single Wire Debug",
+      "key": "singlewiredebug"
+    },
+    {
+      "name": "Sleep Mode Current (Typ.)",
+      "key": "SleepModeCurrent"
+    },
+    {
+      "name": "Slope Compensation / Programmable Ramp Generator",
+      "key": "SlopeCompensation"
+    },
+    {
+      "name": "SSP(SPI/I2C)",
+      "key": "SSP"
+    },
+    {
+      "name": "Stand alone PWM",
+      "key": "standalonePWM"
+    },
+    {
+      "name": "Standalone Output Compare/ Standard PWM",
+      "key": "outputcomparatorPWM"
+    },
+    {
+      "name": "Standby Mode Current (Typ.)",
+      "key": "StandbyModeCurrent"
+    },
+    {
+      "name": "Support LCCG",
+      "key": "SupportLCCG"
+    },
+    {
+      "name": "Supported in MPLAB Code Configurator",
+      "key": "MPLABSupport"
+    },
+    {
+      "name": "Temp. Sensor",
+      "key": "TempSensor"
+    },
+    {
+      "name": "TempRange Max",
+      "key": "tempRangeMax"
+    },
+    {
+      "name": "TempRange Min",
+      "key": "tempRangeMin"
+    },
+    {
+      "name": "Touch Library Support",
+      "key": "TouchSupport"
+    },
+    {
+      "name": "Type of CAN module",
+      "key": "CANType"
+    },
+    {
+      "name": "U(S)ART",
+      "key": "USART"
+    },
+    {
+      "name": "UART with Protocol Support",
+      "key": "UARTwithProtocols"
+    },
+    {
+      "name": "Under-voltage Lockout/Shut-Down",
+      "key": "UnderVolLockout"
+    },
+    {
+      "name": "USB Interface",
+      "key": "USBInterface"
+    },
+    {
+      "name": "Vbat/Vddbu battery backup",
+      "key": "vbat"
+    },
+    {
+      "name": "Watch Dog Timer",
+      "key": "WatchDogTimer"
+    },
+    {
+      "name": "WEB ADMIN SUITE",
+      "key": "Product Manager"
+    },
+    {
+      "name": "Windowed Watch Dog Timer (WWDT)",
+      "key": "WindowedWatchDogTimer"
+    },
+    {
+      "name": "Zero Cross Detect",
+      "key": "zerocrossdetect"
+    }
+  ],
+  "rightRows": [
+    {
+      "name": "CPU",
+      "key": "CPU",
+      "control": "tagselect",
+      "sample": "Cortex-M0+"
+    },
+    {
+      "name": "FunctionalSafetySupport",
+      "key": "FunctionalSafetyStandards",
+      "control": "tagselect",
+      "sample": "ISO 26262 Compliant - ASIL B"
+    },
+    {
+      "name": "Functional Safety Ready/Compliant",
+      "key": "Functional_Safety_Ready_Compliant",
+      "control": "dropdown",
+      "sample": "Select option"
+    },
+    {
+      "name": "Program Memory size (KB)",
+      "key": "Bytes",
+      "control": "text",
+      "sample": ""
+    },
+    {
+      "name": "Pincount",
+      "key": "pincount",
+      "control": "text",
+      "sample": ""
+    },
+    {
+      "name": "Number of Comparators",
+      "key": "Comparators",
+      "control": "text",
+      "sample": ""
+    },
+    {
+      "name": "Operation Voltage Range",
+      "key": "Operation Voltage Range",
+      "control": "text",
+      "sample": ""
+    },
+    {
+      "name": "Operation Volatge Range",
+      "key": "Operation Volatge Range",
+      "control": "text",
+      "sample": ""
+    },
+    {
+      "name": "Cap. Touch Channels",
+      "key": "CapTouchCH",
+      "control": "text",
+      "sample": ""
+    },
+    {
+      "name": "ADC Channels",
+      "key": "noofchannels",
+      "control": "text",
+      "sample": ""
+    },
+    {
+      "name": "ADC Resolution (bits)",
+      "key": "ADCBit",
+      "control": "text",
+      "sample": ""
+    },
+    {
+      "name": "ADC Sampling Rate (ksps)",
+      "key": "ADCSmpRateksps",
+      "control": "text",
+      "sample": ""
+    },
+    {
+      "name": "MVIO Pins",
+      "key": "MVIOpins",
+      "control": "text",
+      "sample": ""
+    },
+    {
+      "name": "Configurable Logic Cell Modules (CLC /CCL) Type",
+      "key": "CLCType",
+      "control": "tagselect",
+      "sample": "CCL"
+    },
+    {
+      "name": "ADC With Computation",
+      "key": "ADCMathPak",
+      "control": "tagselect",
+      "sample": "Yes"
+    },
+    {
+      "name": "Architecture",
+      "key": "Architecture",
+      "control": "tagselect",
+      "sample": "32"
+    },
+    {
+      "name": "Debug Interface",
+      "key": "DebugInterface",
+      "control": "text",
+      "sample": ""
+    },
+    {
+      "name": "CPU Speed (MIPS/DMIPS)",
+      "key": "CPUSpeed",
+      "control": "text",
+      "sample": ""
+    },
+    {
+      "name": "32-Bit Digital Timers",
+      "key": "DigitalTimerQty_32bit",
+      "control": "text",
+      "sample": ""
+    },
+    {
+      "name": "Direct Memory Access (DMA) Channels",
+      "key": "dmac",
+      "control": "text",
+      "sample": ""
+    },
+    {
+      "name": "Family",
+      "key": "Family",
+      "control": "tagselect",
+      "sample": "32-bit MCU"
+    },
+    {
+      "name": "I2C",
+      "key": "I2C",
+      "control": "text",
+      "sample": ""
+    },
+    {
+      "name": "I/O Pins Max",
+      "key": "IOPins",
+      "control": "text",
+      "sample": ""
+    },
+    {
+      "name": "Part Family",
+      "key": "PartFamily",
+      "control": "tagselect",
+      "sample": "PIC32CM PL"
+    },
+    {
+      "name": "Operation Voltage Min.(V)",
+      "key": "OperationVoltageMin",
+      "control": "text",
+      "sample": ""
+    },
+    {
+      "name": "Operation Voltage Max.(V)",
+      "key": "OperationVoltageMax",
+      "control": "text",
+      "sample": ""
+    },
+    {
+      "name": "Part Prefix",
+      "key": "PreFix",
+      "control": "dropdown",
+      "sample": "Select option"
+    },
+    {
+      "name": "Product Name",
+      "key": "ProductName",
+      "control": "text",
+      "sample": ""
+    },
+    {
+      "name": "Serial Communication Interface",
+      "key": "Serial Communication Interface",
+      "control": "text",
+      "sample": ""
+    },
+    {
+      "name": "SPI",
+      "key": "SPI",
+      "control": "text",
+      "sample": ""
+    },
+    {
+      "name": "TempRange Max",
+      "key": "tempRangeMax",
+      "control": "text",
+      "sample": ""
+    },
+    {
+      "name": "TempRange Min",
+      "key": "tempRangeMin",
+      "control": "text",
+      "sample": ""
+    },
+    {
+      "name": "U(S)ART",
+      "key": "USART",
+      "control": "text",
+      "sample": ""
+    },
+    {
+      "name": "CPU Speed Max MHz (megahertz)",
+      "key": "MaxSpeed",
+      "control": "text",
+      "sample": ""
+    },
+    {
+      "name": "Auxiliary Flash (KB)",
+      "key": "auxflash",
+      "control": "text",
+      "sample": ""
+    }
+  ]
+}

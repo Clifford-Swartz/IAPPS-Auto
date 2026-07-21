@@ -1,0 +1,16 @@
+{"t":1779989012193,"event":"part_start","part":"PIC32CM2532LS00100","dry":false}
+{"t":1779989025248,"event":"saved","part":"PIC32CM2532LS00100"}
+{"t":1779989025249,"event":"part_done","part":"PIC32CM2532LS00100"}
+{"t":1779989025250,"event":"part_start","part":"PIC32CZ2051CA70100","dry":false}
+{"t":1779989038886,"event":"edit","part":"PIC32CZ2051CA70100","column":"Peripheral Trigger Generator","action":"picked_option","value":"No","reason":"selected"}
+{"t":1779989040132,"event":"saved","part":"PIC32CZ2051CA70100"}
+{"t":1779989040133,"event":"part_done","part":"PIC32CZ2051CA70100"}
+{"t":1779989040139,"event":"part_start","part":"PIC32CM5164LS60048","dry":false}
+{"t":1779989052384,"event":"saved","part":"PIC32CM5164LS60048"}
+{"t":1779989052384,"event":"part_done","part":"PIC32CM5164LS60048"}
+{"t":1779989052385,"event":"part_start","part":"PIC32CM5164LS60064","dry":false}
+{"t":1779989064366,"event":"saved","part":"PIC32CM5164LS60064"}
+{"t":1779989064367,"event":"part_done","part":"PIC32CM5164LS60064"}
+{"t":1779989064367,"event":"part_start","part":"PIC32CM5164LS60100","dry":false}
+{"t":1779989076632,"event":"saved","part":"PIC32CM5164LS60100"}
+{"t":1779989076633,"event":"part_done","part":"PIC32CM5164LS60100"}

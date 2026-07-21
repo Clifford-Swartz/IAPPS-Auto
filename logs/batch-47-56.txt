@@ -1,0 +1,124 @@
+Targets: 10 part(s) (from #47, count 10)
+Log: logs/run-2026-05-28T16-58-33-744Z.jsonl
+
+=== PIC32CM2532JH00100 (21 edits) [LIVE] ===
+  ~ skip "CPU Speed (MIPS/DMIPS)" = null (junk/blank value)
+  · set  "Packages" = "TQFP"
+  · set  "I2C" = "8"
+  · set  "SPI" = "8"
+  · set  "U(S)ART" = "8"
+  · set  "I2S" = "0"
+  ▾ pick "IrDA" = "Yes" (selected)
+  · set  "Comparator max speed (ns)" = "65"
+  · set  "16-Bit Digital Timers" = "11"
+  · set  "32-Bit Digital Timers" = "1"
+  · set  "Quadrature Encoder Interface" = "1"
+  · set  "PWM Resolution (Bits)" = "24"
+  · set  "PWM Resolution (ns)" = "10"
+  · set  "Number of PWM Time Bases" = "9"
+  · set  "Capture / Compare/PWM (CCP)" = "16"
+  · set  "Input Capture" = "16"
+  · set  "Multiple output CCP (MCCP)" = "8"
+  · set  "Motor Control PWM Outputs" = "14"
+  · set  "Configurable Logic Cell (CLC/CCL)" = "4"
+  ▾ pick "Windowed Watch Dog Timer (WWDT)" = "Yes" (selected)
+  >> Saved
+
+=== PIC32CM5164JH01064 (19 edits) [LIVE] ===
+  ~ skip "CPU Speed (MIPS/DMIPS)" = null (junk/blank value)
+  · set  "Packages" = "TQFP, VQFN"
+  · set  "I2C" = "6"
+  · set  "SPI" = "6"
+  · set  "U(S)ART" = "6"
+  · set  "I2S" = "0"
+  · set  "Comparator max speed (ns)" = "65"
+  · set  "16-Bit Digital Timers" = "11"
+  · set  "32-Bit Digital Timers" = "1"
+  · set  "Quadrature Encoder Interface" = "1"
+  · set  "PWM Resolution (Bits)" = "24"
+  · set  "PWM Resolution (ns)" = "10"
+  · set  "Number of PWM Time Bases" = "9"
+  · set  "Capture / Compare/PWM (CCP)" = "16"
+  · set  "Input Capture" = "16"
+  · set  "Multiple output CCP (MCCP)" = "8"
+  · set  "Motor Control PWM Outputs" = "14"
+  ▾ pick "Windowed Watch Dog Timer (WWDT)" = "Yes" (selected)
+  >> Saved
+
+=== PIC32CM2532JH01100 (19 edits) [LIVE] ===
+  ~ skip "CPU Speed (MIPS/DMIPS)" = null (junk/blank value)
+  · set  "Packages" = "TQFP"
+  · set  "I2C" = "8"
+  · set  "SPI" = "8"
+  · set  "U(S)ART" = "8"
+  · set  "I2S" = "0"
+  · set  "Comparator max speed (ns)" = "65"
+  · set  "16-Bit Digital Timers" = "11"
+  · set  "32-Bit Digital Timers" = "1"
+  · set  "Quadrature Encoder Interface" = "1"
+  · set  "PWM Resolution (Bits)" = "24"
+  · set  "PWM Resolution (ns)" = "10"
+  · set  "Number of PWM Time Bases" = "9"
+  · set  "Capture / Compare/PWM (CCP)" = "16"
+  · set  "Input Capture" = "16"
+  · set  "Multiple output CCP (MCCP)" = "8"
+  · set  "Motor Control PWM Outputs" = "14"
+  ▾ pick "Windowed Watch Dog Timer (WWDT)" = "Yes" (selected)
+  >> Saved
+
+=== PIC32CM6408MC00032 (21 edits) [LIVE] ===
+  ~ skip "CPU Speed (MIPS/DMIPS)" = null (junk/blank value)
+  · set  "Packages" = "TQFP, VQFN"
+  · set  "I2C" = "4"
+  · set  "U(S)ART" = "4"
+  · set  "I2S" = "0"
+  · set  "ADC Resolution (bits)" = "16"
+  · set  "16-Bit Digital Timers" = "8"
+  · set  "32-Bit Digital Timers" = "1"
+  · set  "Quadrature Encoder Interface" = "1"
+  · set  "PWM outputs (including complementary)" = "24"
+  · set  "PWM Resolution (ns)" = "10"
+  · set  "Number of PWM Time Bases" = "9"
+  · set  "Capture / Compare/PWM (CCP)" = "10"
+  · set  "Input Capture" = "10"
+  · set  "Multiple output CCP (MCCP)" = "5"
+  · set  "Motor Control PWM Outputs" = "14"
+  ▾ pick "Configurable Logic Cell Modules (CLC /CCL) Type" = "CCL" (selected)
+  · set  "Configurable Logic Cell (CLC/CCL)" = "4"
+  ▾ pick "Windowed Watch Dog Timer (WWDT)" = "Yes" (selected)
+  ▾ pick "Brown-Out Reset" = "BOR" (already_set)
+  >> Saved
+
+=== PIC32CM5164JH00100 (21 edits) [LIVE] ===
+  ~ skip "CPU Speed (MIPS/DMIPS)" = null (junk/blank value)
+  · set  "Packages" = "TQFP"
+  · set  "I2C" = "8"
+  · set  "SPI" = "8"
+  · set  "U(S)ART" = "8"
+  · set  "I2S" = "0"
+  ▾ pick "IrDA" = "Yes" (selected)
+  · set  "Comparator max speed (ns)" = "65"
+  · set  "16-Bit Digital Timers" = "11"
+  · set  "32-Bit Digital Timers" = "1"
+  · set  "Quadrature Encoder Interface" = "1"
+  · set  "PWM Resolution (Bits)" = "24"
+  · set  "PWM Resolution (ns)" = "10"
+  · set  "Number of PWM Time Bases" = "9"
+  · set  "Capture / Compare/PWM (CCP)" = "16"
+  · set  "Input Capture" = "16"
+  · set  "Multiple output CCP (MCCP)" = "8"
+node:internal/process/promises:289
+            triggerUncaughtException(err, true /* fromPromise */);
+            ^
+
+locator.click: Target page, context or browser has been closed
+Call log:
+[2m  - waiting for locator('div.chartFieldsBox table.table tbody tr').nth(114).locator('input[type="text"], input.form-control').first()[22m
+[2m    - locator resolved to <input type="text" data-v-3bc84555="" class="form-control" id="parametricValue114" name="parametricValue114"/>[22m
+[2m  - attempting click action[22m
+[2m    - waiting for element to be visible, enabled and stable[22m
+
+    at processPart (C:\Users\C19257\Desktop\Code\IAPPS Auto\scripts\run.js:172:21)
+    at async main (C:\Users\C19257\Desktop\Code\IAPPS Auto\scripts\run.js:222:17)
+
+Node.js v20.11.1

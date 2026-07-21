@@ -1,0 +1,106 @@
+{"t":1779987513795,"event":"part_start","part":"PIC32CM2532JH00100","dry":false}
+{"t":1779987524606,"event":"edit","part":"PIC32CM2532JH00100","column":"CPU Speed (MIPS/DMIPS)","action":"skipped_value","value":null}
+{"t":1779987529584,"event":"edit","part":"PIC32CM2532JH00100","column":"Packages","action":"filled_text","value":"TQFP"}
+{"t":1779987531615,"event":"edit","part":"PIC32CM2532JH00100","column":"I2C","action":"filled_text","value":"8"}
+{"t":1779987533728,"event":"edit","part":"PIC32CM2532JH00100","column":"SPI","action":"filled_text","value":"8"}
+{"t":1779987535754,"event":"edit","part":"PIC32CM2532JH00100","column":"U(S)ART","action":"filled_text","value":"8"}
+{"t":1779987537777,"event":"edit","part":"PIC32CM2532JH00100","column":"I2S","action":"filled_text","value":"0"}
+{"t":1779987538359,"event":"edit","part":"PIC32CM2532JH00100","column":"IrDA","action":"picked_option","value":"Yes","reason":"selected"}
+{"t":1779987538460,"event":"edit","part":"PIC32CM2532JH00100","column":"Comparator max speed (ns)","action":"filled_text","value":"65"}
+{"t":1779987540496,"event":"edit","part":"PIC32CM2532JH00100","column":"16-Bit Digital Timers","action":"filled_text","value":"11"}
+{"t":1779987540597,"event":"edit","part":"PIC32CM2532JH00100","column":"32-Bit Digital Timers","action":"filled_text","value":"1"}
+{"t":1779987540689,"event":"edit","part":"PIC32CM2532JH00100","column":"Quadrature Encoder Interface","action":"filled_text","value":"1"}
+{"t":1779987540777,"event":"edit","part":"PIC32CM2532JH00100","column":"PWM Resolution (Bits)","action":"filled_text","value":"24"}
+{"t":1779987540891,"event":"edit","part":"PIC32CM2532JH00100","column":"PWM Resolution (ns)","action":"filled_text","value":"10"}
+{"t":1779987540982,"event":"edit","part":"PIC32CM2532JH00100","column":"Number of PWM Time Bases","action":"filled_text","value":"9"}
+{"t":1779987541067,"event":"edit","part":"PIC32CM2532JH00100","column":"Capture / Compare/PWM (CCP)","action":"filled_text","value":"16"}
+{"t":1779987543095,"event":"edit","part":"PIC32CM2532JH00100","column":"Input Capture","action":"filled_text","value":"16"}
+{"t":1779987543197,"event":"edit","part":"PIC32CM2532JH00100","column":"Multiple output CCP (MCCP)","action":"filled_text","value":"8"}
+{"t":1779987543283,"event":"edit","part":"PIC32CM2532JH00100","column":"Motor Control PWM Outputs","action":"filled_text","value":"14"}
+{"t":1779987543370,"event":"edit","part":"PIC32CM2532JH00100","column":"Configurable Logic Cell (CLC/CCL)","action":"filled_text","value":"4"}
+{"t":1779987545864,"event":"edit","part":"PIC32CM2532JH00100","column":"Windowed Watch Dog Timer (WWDT)","action":"picked_option","value":"Yes","reason":"selected"}
+{"t":1779987547130,"event":"saved","part":"PIC32CM2532JH00100"}
+{"t":1779987547132,"event":"part_done","part":"PIC32CM2532JH00100"}
+{"t":1779987547132,"event":"part_start","part":"PIC32CM5164JH01064","dry":false}
+{"t":1779987558796,"event":"edit","part":"PIC32CM5164JH01064","column":"CPU Speed (MIPS/DMIPS)","action":"skipped_value","value":null}
+{"t":1779987560830,"event":"edit","part":"PIC32CM5164JH01064","column":"Packages","action":"filled_text","value":"TQFP, VQFN"}
+{"t":1779987562895,"event":"edit","part":"PIC32CM5164JH01064","column":"I2C","action":"filled_text","value":"6"}
+{"t":1779987564936,"event":"edit","part":"PIC32CM5164JH01064","column":"SPI","action":"filled_text","value":"6"}
+{"t":1779987566980,"event":"edit","part":"PIC32CM5164JH01064","column":"U(S)ART","action":"filled_text","value":"6"}
+{"t":1779987569086,"event":"edit","part":"PIC32CM5164JH01064","column":"I2S","action":"filled_text","value":"0"}
+{"t":1779987569180,"event":"edit","part":"PIC32CM5164JH01064","column":"Comparator max speed (ns)","action":"filled_text","value":"65"}
+{"t":1779987571438,"event":"edit","part":"PIC32CM5164JH01064","column":"16-Bit Digital Timers","action":"filled_text","value":"11"}
+{"t":1779987571666,"event":"edit","part":"PIC32CM5164JH01064","column":"32-Bit Digital Timers","action":"filled_text","value":"1"}
+{"t":1779987571881,"event":"edit","part":"PIC32CM5164JH01064","column":"Quadrature Encoder Interface","action":"filled_text","value":"1"}
+{"t":1779987572102,"event":"edit","part":"PIC32CM5164JH01064","column":"PWM Resolution (Bits)","action":"filled_text","value":"24"}
+{"t":1779987572292,"event":"edit","part":"PIC32CM5164JH01064","column":"PWM Resolution (ns)","action":"filled_text","value":"10"}
+{"t":1779987572494,"event":"edit","part":"PIC32CM5164JH01064","column":"Number of PWM Time Bases","action":"filled_text","value":"9"}
+{"t":1779987572693,"event":"edit","part":"PIC32CM5164JH01064","column":"Capture / Compare/PWM (CCP)","action":"filled_text","value":"16"}
+{"t":1779987575009,"event":"edit","part":"PIC32CM5164JH01064","column":"Input Capture","action":"filled_text","value":"16"}
+{"t":1779987575259,"event":"edit","part":"PIC32CM5164JH01064","column":"Multiple output CCP (MCCP)","action":"filled_text","value":"8"}
+{"t":1779987575438,"event":"edit","part":"PIC32CM5164JH01064","column":"Motor Control PWM Outputs","action":"filled_text","value":"14"}
+{"t":1779987578187,"event":"edit","part":"PIC32CM5164JH01064","column":"Windowed Watch Dog Timer (WWDT)","action":"picked_option","value":"Yes","reason":"selected"}
+{"t":1779987579484,"event":"saved","part":"PIC32CM5164JH01064"}
+{"t":1779987579486,"event":"part_done","part":"PIC32CM5164JH01064"}
+{"t":1779987579487,"event":"part_start","part":"PIC32CM2532JH01100","dry":false}
+{"t":1779987590571,"event":"edit","part":"PIC32CM2532JH01100","column":"CPU Speed (MIPS/DMIPS)","action":"skipped_value","value":null}
+{"t":1779987592895,"event":"edit","part":"PIC32CM2532JH01100","column":"Packages","action":"filled_text","value":"TQFP"}
+{"t":1779987595382,"event":"edit","part":"PIC32CM2532JH01100","column":"I2C","action":"filled_text","value":"8"}
+{"t":1779987597786,"event":"edit","part":"PIC32CM2532JH01100","column":"SPI","action":"filled_text","value":"8"}
+{"t":1779987600056,"event":"edit","part":"PIC32CM2532JH01100","column":"U(S)ART","action":"filled_text","value":"8"}
+{"t":1779987602396,"event":"edit","part":"PIC32CM2532JH01100","column":"I2S","action":"filled_text","value":"0"}
+{"t":1779987602606,"event":"edit","part":"PIC32CM2532JH01100","column":"Comparator max speed (ns)","action":"filled_text","value":"65"}
+{"t":1779987604923,"event":"edit","part":"PIC32CM2532JH01100","column":"16-Bit Digital Timers","action":"filled_text","value":"11"}
+{"t":1779987605099,"event":"edit","part":"PIC32CM2532JH01100","column":"32-Bit Digital Timers","action":"filled_text","value":"1"}
+{"t":1779987605293,"event":"edit","part":"PIC32CM2532JH01100","column":"Quadrature Encoder Interface","action":"filled_text","value":"1"}
+{"t":1779987605519,"event":"edit","part":"PIC32CM2532JH01100","column":"PWM Resolution (Bits)","action":"filled_text","value":"24"}
+{"t":1779987605766,"event":"edit","part":"PIC32CM2532JH01100","column":"PWM Resolution (ns)","action":"filled_text","value":"10"}
+{"t":1779987605952,"event":"edit","part":"PIC32CM2532JH01100","column":"Number of PWM Time Bases","action":"filled_text","value":"9"}
+{"t":1779987606159,"event":"edit","part":"PIC32CM2532JH01100","column":"Capture / Compare/PWM (CCP)","action":"filled_text","value":"16"}
+{"t":1779987608448,"event":"edit","part":"PIC32CM2532JH01100","column":"Input Capture","action":"filled_text","value":"16"}
+{"t":1779987608711,"event":"edit","part":"PIC32CM2532JH01100","column":"Multiple output CCP (MCCP)","action":"filled_text","value":"8"}
+{"t":1779987608947,"event":"edit","part":"PIC32CM2532JH01100","column":"Motor Control PWM Outputs","action":"filled_text","value":"14"}
+{"t":1779987611766,"event":"edit","part":"PIC32CM2532JH01100","column":"Windowed Watch Dog Timer (WWDT)","action":"picked_option","value":"Yes","reason":"selected"}
+{"t":1779987613050,"event":"saved","part":"PIC32CM2532JH01100"}
+{"t":1779987613052,"event":"part_done","part":"PIC32CM2532JH01100"}
+{"t":1779987613053,"event":"part_start","part":"PIC32CM6408MC00032","dry":false}
+{"t":1779987630385,"event":"edit","part":"PIC32CM6408MC00032","column":"CPU Speed (MIPS/DMIPS)","action":"skipped_value","value":null}
+{"t":1779987632650,"event":"edit","part":"PIC32CM6408MC00032","column":"Packages","action":"filled_text","value":"TQFP, VQFN"}
+{"t":1779987632825,"event":"edit","part":"PIC32CM6408MC00032","column":"I2C","action":"filled_text","value":"4"}
+{"t":1779987633006,"event":"edit","part":"PIC32CM6408MC00032","column":"U(S)ART","action":"filled_text","value":"4"}
+{"t":1779987633207,"event":"edit","part":"PIC32CM6408MC00032","column":"I2S","action":"filled_text","value":"0"}
+{"t":1779987633402,"event":"edit","part":"PIC32CM6408MC00032","column":"ADC Resolution (bits)","action":"filled_text","value":"16"}
+{"t":1779987633563,"event":"edit","part":"PIC32CM6408MC00032","column":"16-Bit Digital Timers","action":"filled_text","value":"8"}
+{"t":1779987633762,"event":"edit","part":"PIC32CM6408MC00032","column":"32-Bit Digital Timers","action":"filled_text","value":"1"}
+{"t":1779987633952,"event":"edit","part":"PIC32CM6408MC00032","column":"Quadrature Encoder Interface","action":"filled_text","value":"1"}
+{"t":1779987634141,"event":"edit","part":"PIC32CM6408MC00032","column":"PWM outputs (including complementary)","action":"filled_text","value":"24"}
+{"t":1779987634343,"event":"edit","part":"PIC32CM6408MC00032","column":"PWM Resolution (ns)","action":"filled_text","value":"10"}
+{"t":1779987634535,"event":"edit","part":"PIC32CM6408MC00032","column":"Number of PWM Time Bases","action":"filled_text","value":"9"}
+{"t":1779987634703,"event":"edit","part":"PIC32CM6408MC00032","column":"Capture / Compare/PWM (CCP)","action":"filled_text","value":"10"}
+{"t":1779987634873,"event":"edit","part":"PIC32CM6408MC00032","column":"Input Capture","action":"filled_text","value":"10"}
+{"t":1779987635053,"event":"edit","part":"PIC32CM6408MC00032","column":"Multiple output CCP (MCCP)","action":"filled_text","value":"5"}
+{"t":1779987635309,"event":"edit","part":"PIC32CM6408MC00032","column":"Motor Control PWM Outputs","action":"filled_text","value":"14"}
+{"t":1779987635928,"event":"edit","part":"PIC32CM6408MC00032","column":"Configurable Logic Cell Modules (CLC /CCL) Type","action":"picked_option","value":"CCL","reason":"selected"}
+{"t":1779987636112,"event":"edit","part":"PIC32CM6408MC00032","column":"Configurable Logic Cell (CLC/CCL)","action":"filled_text","value":"4"}
+{"t":1779987638897,"event":"edit","part":"PIC32CM6408MC00032","column":"Windowed Watch Dog Timer (WWDT)","action":"picked_option","value":"Yes","reason":"selected"}
+{"t":1779987638907,"event":"edit","part":"PIC32CM6408MC00032","column":"Brown-Out Reset","action":"picked_option","value":"BOR","reason":"already_set"}
+{"t":1779987640193,"event":"saved","part":"PIC32CM6408MC00032"}
+{"t":1779987640195,"event":"part_done","part":"PIC32CM6408MC00032"}
+{"t":1779987640196,"event":"part_start","part":"PIC32CM5164JH00100","dry":false}
+{"t":1779987652204,"event":"edit","part":"PIC32CM5164JH00100","column":"CPU Speed (MIPS/DMIPS)","action":"skipped_value","value":null}
+{"t":1779987654398,"event":"edit","part":"PIC32CM5164JH00100","column":"Packages","action":"filled_text","value":"TQFP"}
+{"t":1779987656688,"event":"edit","part":"PIC32CM5164JH00100","column":"I2C","action":"filled_text","value":"8"}
+{"t":1779987658975,"event":"edit","part":"PIC32CM5164JH00100","column":"SPI","action":"filled_text","value":"8"}
+{"t":1779987661256,"event":"edit","part":"PIC32CM5164JH00100","column":"U(S)ART","action":"filled_text","value":"8"}
+{"t":1779987663589,"event":"edit","part":"PIC32CM5164JH00100","column":"I2S","action":"filled_text","value":"0"}
+{"t":1779987664245,"event":"edit","part":"PIC32CM5164JH00100","column":"IrDA","action":"picked_option","value":"Yes","reason":"selected"}
+{"t":1779987664445,"event":"edit","part":"PIC32CM5164JH00100","column":"Comparator max speed (ns)","action":"filled_text","value":"65"}
+{"t":1779987666710,"event":"edit","part":"PIC32CM5164JH00100","column":"16-Bit Digital Timers","action":"filled_text","value":"11"}
+{"t":1779987666878,"event":"edit","part":"PIC32CM5164JH00100","column":"32-Bit Digital Timers","action":"filled_text","value":"1"}
+{"t":1779987667054,"event":"edit","part":"PIC32CM5164JH00100","column":"Quadrature Encoder Interface","action":"filled_text","value":"1"}
+{"t":1779987667257,"event":"edit","part":"PIC32CM5164JH00100","column":"PWM Resolution (Bits)","action":"filled_text","value":"24"}
+{"t":1779987667442,"event":"edit","part":"PIC32CM5164JH00100","column":"PWM Resolution (ns)","action":"filled_text","value":"10"}
+{"t":1779987667659,"event":"edit","part":"PIC32CM5164JH00100","column":"Number of PWM Time Bases","action":"filled_text","value":"9"}
+{"t":1779987667827,"event":"edit","part":"PIC32CM5164JH00100","column":"Capture / Compare/PWM (CCP)","action":"filled_text","value":"16"}
+{"t":1779987670057,"event":"edit","part":"PIC32CM5164JH00100","column":"Input Capture","action":"filled_text","value":"16"}
+{"t":1779987671203,"event":"edit","part":"PIC32CM5164JH00100","column":"Multiple output CCP (MCCP)","action":"filled_text","value":"8"}

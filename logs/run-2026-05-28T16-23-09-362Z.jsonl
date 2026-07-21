@@ -1,0 +1,4 @@
+{"t":1779985389443,"event":"part_start","part":"PIC32CM5112SG00064","dry":false}
+{"t":1779985403837,"event":"edit","part":"PIC32CM5112SG00064","column":"Peripheral Trigger Generator","action":"picked_option","value":"No","reason":"selected"}
+{"t":1779985405105,"event":"saved","part":"PIC32CM5112SG00064"}
+{"t":1779985405107,"event":"part_done","part":"PIC32CM5112SG00064"}
